@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { CountryGuideView } from './components/CountryGuideView';
 import { Header } from './components/Header';
+import { ServicesPriceList } from './components/ServicesPriceList';
 import { DESTINATIONS, GUIDE_TABS } from './data/destinations';
 import { GuideTabId } from './types/counselling';
 
@@ -62,6 +63,7 @@ export default function App() {
   const baselineRef = useRef<HTMLElement | null>(null);
   const dossierRef = useRef<HTMLDivElement | null>(null);
   const sectionTabsRef = useRef<HTMLDivElement | null>(null);
+  const servicesRef = useRef<HTMLElement | null>(null);
   const isFirstUrlSyncRef = useRef(true);
   const isPoppingRef = useRef(false);
 
@@ -154,6 +156,10 @@ export default function App() {
     baselineRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
+  const handleJumpServices = () => {
+    servicesRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
   const handlePrintGuide = () => {
     window.print();
   };
@@ -164,6 +170,7 @@ export default function App() {
         activeTab={activeTab}
         onJumpSection={handleJumpSection}
         onJumpBaseline={handleJumpBaseline}
+        onJumpServices={handleJumpServices}
         onPrintGuide={handlePrintGuide}
       />
 
@@ -186,6 +193,8 @@ export default function App() {
             setTheme((t) => (t === 'light' ? 'dark' : 'light'))
           }
         />
+
+        <ServicesPriceList sectionRef={servicesRef} />
       </main>
 
       <footer className="no-print border-t border-[#E2E0DC] dark:border-[#1E293B] bg-white dark:bg-[#111827] mt-10">

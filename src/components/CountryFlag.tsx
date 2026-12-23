@@ -70,6 +70,15 @@ export const CountryFlag: React.FC<CountryFlagProps> = ({
         </svg>
       );
 
+    case 'germany':
+      return (
+        <svg viewBox="0 0 60 40" className={baseClass} aria-hidden="true">
+          <rect width="60" height="13.34" fill="#000000" />
+          <rect y="13.33" width="60" height="13.34" fill="#DD0000" />
+          <rect y="26.66" width="60" height="13.34" fill="#FFCE00" />
+        </svg>
+      );
+
     case 'india':
       return (
         <svg viewBox="0 0 60 40" className={baseClass} aria-hidden="true">

@@ -6,6 +6,7 @@ interface HeaderProps {
   activeTab: GuideTabId;
   onJumpSection: (tab: GuideTabId) => void;
   onJumpBaseline: () => void;
+  onJumpServices: () => void;
   onPrintGuide: () => void;
 }
 
@@ -13,6 +14,7 @@ export const Header: React.FC<HeaderProps> = ({
   activeTab,
   onJumpSection,
   onJumpBaseline,
+  onJumpServices,
   onPrintGuide,
 }) => {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -79,6 +81,13 @@ export const Header: React.FC<HeaderProps> = ({
           >
             Questions &amp; Red Flags
           </button>
+          <button
+            type="button"
+            onClick={() => handleLink(onJumpServices)}
+            className="py-1 whitespace-nowrap shrink-0 cursor-pointer text-[#475569] dark:text-[#94A3B8] hover:text-[#0F172A] dark:hover:text-[#F8FAFC] hover:underline underline-offset-8 transition-colors"
+          >
+            Services &amp; Fees
+          </button>
         </nav>
 
         {/* Zone 3: 1 primary action + mobile menu button */}
@@ -142,6 +151,13 @@ export const Header: React.FC<HeaderProps> = ({
               className="px-3 py-2.5 rounded-lg border border-[#E2E0DC] dark:border-[#334155] bg-white dark:bg-[#111827] text-xs font-semibold text-[#0F172A] dark:text-[#F8FAFC] min-h-[44px] cursor-pointer"
             >
               Questions &amp; Red Flags
+            </button>
+            <button
+              type="button"
+              onClick={() => handleLink(onJumpServices)}
+              className="col-span-2 px-3 py-2.5 rounded-lg border border-[#E2E0DC] dark:border-[#334155] bg-white dark:bg-[#111827] text-xs font-semibold text-[#0F172A] dark:text-[#F8FAFC] min-h-[44px] cursor-pointer"
+            >
+              Services &amp; Fees
             </button>
           </div>
         </nav>

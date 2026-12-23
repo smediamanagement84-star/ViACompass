@@ -25,16 +25,16 @@ export const GUIDE_TABS: { id: GuideTabId; label: string; shortLabel: string }[]
 ];
 
 export const DEFAULT_EXCHANGE_RATES: ExchangeRates = {
-  AUD: 91,
-  CAD: 99,
-  DKK: 19.6,
-  EUR: 148,
+  AUD: 96,
+  CAD: 103,
+  DKK: 21,
+  EUR: 158,
   INR: 1.6,
-  JPY: 0.91,
-  NZD: 81,
-  USD: 136,
-  AED: 37,
-  GBP: 174,
+  JPY: 0.92,
+  NZD: 86,
+  USD: 148,
+  AED: 40,
+  GBP: 189,
 };
 
 export const BASELINE_NEPAL_DOCS: {
@@ -69,18 +69,18 @@ export const DESTINATIONS: CountryGuide[] = [
     title: 'Australia',
     visaPathway: 'Student Visa – Subclass 500',
     regionLabel: 'Oceania',
-    lastVerified: 'Nov 2026',
+    lastVerified: 'Dec 2026',
     snapshot: [
       {
         label: '12-Month Living Floor',
-        value: 'AUD 29,710 (~NRS 27.0L)',
-        note: 'Australian Dollars (AUD) (~Nepalese Rupees / NRS 27.0 Lakh) + AUD 2,500 (~NRS 2.3 Lakh) travel',
+        value: 'AUD 29,710 (~NRS 28.5L)',
+        note: 'Australian Dollars (AUD) (~Nepalese Rupees / NRS 28.5 Lakh) + AUD 2,000–2,500 (~NRS 1.9–2.4 Lakh) travel',
         targetTab: '2',
       },
       {
         label: 'Visa Charge (Subclass 500)',
-        value: 'AUD 2,500 (~NRS 2.28L)',
-        note: 'Australian Dollars (AUD) (~Nepalese Rupees / NRS 2,27,500), effective 1 July 2026',
+        value: 'AUD 2,500 (~NRS 2.40L)',
+        note: 'Australian Dollars (AUD) (~Nepalese Rupees / NRS 2,40,000) base offshore rate',
         targetTab: '5',
       },
       {
@@ -97,15 +97,15 @@ export const DESTINATIONS: CountryGuide[] = [
       },
     ],
     quickAnswer: {
-      cashBeforeFlyingNRS: 'NRS 16 – 28 Lakh',
+      cashBeforeFlyingNRS: 'NRS 17 – 30 Lakh',
       cashBreakdown: [
         'English Test (International English Language Testing System / IELTS or Pearson Test of English / PTE) + Nepal docs, No Objection Certificate (NOC), medical & Visa Facilitation Services (VFS Global): ~Nepalese Rupees (NRS) 60,000–75,000',
-        '1st Semester Tuition Deposit + Overseas Student Health Cover (OSHC): typically Australian Dollars (AUD) 12,000–22,000 (~NRS 10.9–20.0 Lakh)',
-        'Subclass 500 Visa Fee: AUD 2,500 (~NRS 2,27,500) + one-way flight (~NRS 1.2–1.6 Lakh)',
+        '1st Semester Tuition Deposit + Overseas Student Health Cover (OSHC): typically Australian Dollars (AUD) 12,000–22,000 (~NRS 11.5–21.1 Lakh)',
+        'Subclass 500 Visa Fee: AUD 2,500 (~NRS 2,40,000) + one-way flight (~NRS 1.2–1.6 Lakh)',
       ],
-      bankBalanceShowNRS: 'NRS 35 – 50+ Lakh (or Education Loan)',
+      bankBalanceShowNRS: 'NRS 38 – 55+ Lakh (or Education Loan)',
       bankShowRule:
-        'Must cover AUD 29,710 (~NRS 27.0L) living + unpaid 1st-year tuition + AUD 2,500 (~NRS 2.3L) travel in "A"-class savings / Fixed Deposit (FD) or sanctioned bank education loan.',
+        'Must cover AUD 29,710 (~NRS 28.5L) living + unpaid 1st-year tuition + AUD 2,000–2,500 (~NRS 1.9–2.4L) travel in "A"-class savings / Fixed Deposit (FD) or sanctioned bank education loan.',
       totalTimeline: '4 – 6 months from Offer Letter to flying',
     },
     notarizationDocs: [
@@ -126,9 +126,9 @@ export const DESTINATIONS: CountryGuide[] = [
     section2: {
       title: '2. Financial Documents and Requirements',
       items: [
-        '**12-month living cost floor:** **Australian Dollars (AUD) 29,710** (~Nepalese Rupees / NRS 27.0 Lakh) for the main applicant, plus **AUD 10,394** (~NRS 9.5 Lakh) for a spouse/de facto partner and **AUD 4,892** (~NRS 4.5 Lakh) per dependent child (plus AUD 13,000–13,502/year / ~NRS 11.8–12.3 Lakh schooling if school-aged children accompany).',
-        '**Tuition & travel calculation:** Must also show 12 months of unpaid tuition fees (or full tuition if the course is under 12 months) plus travel costs (~**Australian Dollars / AUD 2,500**, ~NRS 2.3 Lakh for applicants from Nepal).',
-        '**Annual income option (alternative):** Personal annual income evidence of at least **Australian Dollars (AUD) 87,856** (~NRS 80.0 Lakh) with no family members or **AUD 102,500** (~NRS 93.3 Lakh) with family members.',
+        '**12-month living cost floor:** **Australian Dollars (AUD) 29,710** (~Nepalese Rupees / NRS 28.5 Lakh) for the main applicant, plus **AUD 10,394** (~NRS 10.0 Lakh) for a spouse/de facto partner and **AUD 4,449** (~NRS 4.3 Lakh) per dependent child (plus AUD 13,502/year / ~NRS 13.0 Lakh schooling if school-aged children accompany).',
+        '**Tuition & travel calculation:** Must also show 12 months of unpaid tuition fees (or full tuition if the course is under 12 months) plus travel costs (~**Australian Dollars / AUD 2,000–2,500**, ~NRS 1.9–2.4 Lakh for applicants from Nepal).',
+        '**Annual income option (alternative):** Personal annual income evidence of at least **Australian Dollars (AUD) 87,856** (~NRS 84.3 Lakh) with no family members or **AUD 102,500** (~NRS 98.4 Lakh) with family members.',
         '**Accepted proof:** Official bank balance certificates and transaction statements from "A"-class commercial banks showing gradual accumulation and explained large deposits, Fixed Deposits (FD), or an official education loan sanction/disbursement letter from an approved financial institution, paired with sponsor income and tax proof.',
       ],
     },
@@ -162,10 +162,10 @@ export const DESTINATIONS: CountryGuide[] = [
       ],
       costsHeading: 'Key costs:',
       costs: [
-        'Subclass 500 visa fee: **Australian Dollars (AUD) 2,500** (~Nepalese Rupees / NRS 2,27,500; main applicant, effective 1 July 2026).',
+        'Subclass 500 visa fee: **Australian Dollars (AUD) 2,500** (~Nepalese Rupees / NRS 2,40,000 base applicant; additional adult AUD 1,530, dependent child AUD 500; an extra onshore charge of up to AUD 1,500 may apply for certain onshore student switches).',
         'Nepal No Objection Certificate (NOC) fee: **Nepalese Rupees (NRS) 2,000**.',
         'Visa Facilitation Services (VFS Global) biometrics & medical exam: roughly **Nepalese Rupees (NRS) 15,000–25,000** combined.',
-        'Tuition & Overseas Student Health Cover (OSHC): varies by institution and course (typically Australian Dollars / AUD 18,000–35,000+/year, ~NRS 16.4–31.9+ Lakh/year tuition plus OSHC).',
+        'Tuition & Overseas Student Health Cover (OSHC): varies by institution and course (typically Australian Dollars / AUD 18,000–35,000+/year, ~NRS 17.3–33.6+ Lakh/year tuition plus OSHC).',
       ],
     },
     counselling: {
@@ -181,7 +181,7 @@ export const DESTINATIONS: CountryGuide[] = [
       postStudyWork:
         '**2–3 years Post-Study Work (PSW)** via Temporary Graduate Visa (Subclass 485): 2 yrs Bachelor’s, 2–3 yrs Master’s (+1 yr in eligible regional areas).',
       dependentPolicy:
-        '**Spouse & children ALLOWED** with extra funds (Australian Dollars / AUD 10,394 / ~NRS 9.5L spouse + AUD 4,892 / ~NRS 4.5L per child) + family Overseas Student Health Cover (OSHC). Master’s/Research spouses get unlimited work rights; Bachelor’s spouses have a 48 hr/fortnight cap.',
+        '**Spouse & children ALLOWED** with extra funds (Australian Dollars / AUD 10,394 / ~NRS 10.0L spouse + AUD 4,449 / ~NRS 4.3L per child) + family Overseas Student Health Cover (OSHC). Master’s/Research spouses get unlimited work rights; Bachelor’s spouses have a 48 hr/fortnight cap.',
       gapPolicy:
         '**0–1 yr gap straightforward; 2+ yrs requires continuous work/tax proof** (salary bank credits, Tax Clearance / *Kar Chuktani*, or verifiable business/diploma records).',
       languageSummary:
@@ -198,7 +198,7 @@ export const DESTINATIONS: CountryGuide[] = [
         bankAccountAndSponsor:
           '**"A"-class bank** savings/FD or **Education Loan** (parents/close sponsors); 3–6 mo statement + matching tax clearance.',
         spouseRule:
-          '**YES — Spouse allowed** (extra ~NRS 9.5L show). Master’s spouses get **unlimited work rights**.',
+          '**YES — Spouse allowed** (extra ~NRS 10.0L show). Master’s spouses get **unlimited work rights**.',
         topRefusalTrap:
           'Unexplained lump-sum cash deposits or Ward Annual Income contradicting bank balance (plus weak Genuine Student / GS career ROI).',
         borderlineBackup:
@@ -291,7 +291,7 @@ export const DESTINATIONS: CountryGuide[] = [
         category: 'Financial',
         stage: 'visa',
         label: '"A"-Class Bank Statement / Education Loan',
-        detail: 'Australian Dollars (AUD) 29,710 (~NRS 27.0L) + 1 yr unpaid tuition + AUD 2,500 (~NRS 2.3L) travel',
+        detail: 'Australian Dollars (AUD) 29,710 (~NRS 28.5L) + 1 yr unpaid tuition + AUD 2,000–2,500 (~NRS 1.9–2.4L) travel',
         expiryNote: 'Fresh 3–6 mo trail',
       },
       {
@@ -329,18 +329,18 @@ export const DESTINATIONS: CountryGuide[] = [
     title: 'Canada',
     visaPathway: 'Study Permit',
     regionLabel: 'North America',
-    lastVerified: 'Nov 2026',
+    lastVerified: 'Dec 2026',
     snapshot: [
       {
         label: 'Living Floor (Outside Quebec / QC)',
-        value: 'CAD 23,448 (~NRS 23.2L)',
-        note: 'Canadian Dollars (CAD) (~Nepalese Rupees / NRS 23.2 Lakh) outside Quebec + tuition',
+        value: 'CAD 23,448 (~NRS 24.2L)',
+        note: 'Canadian Dollars (CAD) (~Nepalese Rupees / NRS 24.2 Lakh) outside Quebec + tuition',
         targetTab: '2',
       },
       {
         label: 'Permit + Biometrics',
-        value: 'CAD 235 (~NRS 23,300)',
-        note: 'Canadian Dollars (CAD) 150 Study Permit + CAD 85 biometrics (~Nepalese Rupees / NRS 23,300)',
+        value: 'CAD 235 (~NRS 24,200)',
+        note: 'Canadian Dollars (CAD) 150 Study Permit + CAD 85 biometrics (~Nepalese Rupees / NRS 24,200)',
         targetTab: '5',
       },
       {
@@ -357,16 +357,16 @@ export const DESTINATIONS: CountryGuide[] = [
       },
     ],
     quickAnswer: {
-      cashBeforeFlyingNRS: 'NRS 14 – 27 Lakh (or NRS 35L+ with Guaranteed Investment Certificate / GIC)',
+      cashBeforeFlyingNRS: 'NRS 15 – 28 Lakh (or NRS 37L+ with Guaranteed Investment Certificate / GIC)',
       cashBreakdown: [
         'English Test (International English Language Testing System / IELTS or Pearson Test of English / PTE) + Nepal docs, No Objection Certificate (NOC), medical & Visa Facilitation Services (VFS Global): ~Nepalese Rupees (NRS) 60,000–70,000',
-        '1st Semester / Year Tuition Deposit (for Provincial/Territorial Attestation Letter / PAL/TAL): typically Canadian Dollars (CAD) 10,000–22,000 (~NRS 9.9–21.8 Lakh)',
-        'Study Permit + Biometrics: CAD 235 (~NRS 23,300) + one-way flight (~NRS 1.8–2.4 Lakh)',
-        'Optional Guaranteed Investment Certificate (GIC): CAD 23,448 (~NRS 23.2 Lakh) deposited in your own Canadian bank account for living expenses',
+        '1st Semester / Year Tuition Deposit (for Provincial/Territorial Attestation Letter / PAL/TAL): typically Canadian Dollars (CAD) 10,000–22,000 (~NRS 10.3–22.7 Lakh)',
+        'Study Permit + Biometrics: CAD 235 (~NRS 24,200) + one-way flight (~NRS 1.8–2.4 Lakh)',
+        'Optional Guaranteed Investment Certificate (GIC): CAD 23,448 (~NRS 24.2 Lakh) deposited in your own Canadian bank account for living expenses',
       ],
-      bankBalanceShowNRS: 'NRS 32 – 48+ Lakh (with Tuition / Guaranteed Investment Certificate)',
+      bankBalanceShowNRS: 'NRS 35 – 52+ Lakh (with Tuition / Guaranteed Investment Certificate)',
       bankShowRule:
-        '6-month bank statements showing Canadian Dollars (CAD) 23,448 (~NRS 23.2L) living outside Quebec + 1st-year tuition + travel, or education loan + Guaranteed Investment Certificate (GIC).',
+        '6-month bank statements showing Canadian Dollars (CAD) 23,448 (~NRS 24.2L) living outside Quebec + 1st-year tuition + travel, or education loan + Guaranteed Investment Certificate (GIC).',
       totalTimeline: '4 – 7 months from Offer Letter to flying',
     },
     notarizationDocs: [
@@ -386,7 +386,7 @@ export const DESTINATIONS: CountryGuide[] = [
     section2: {
       title: '2. Financial Documents and Requirements',
       items: [
-        '**Living cost floor (from 1 September 2026):** **Canadian Dollars (CAD) 23,448** (~Nepalese Rupees / NRS 23.2 Lakh) for 1 person outside Quebec (QC), **CAD 29,192** (~NRS 28.9 Lakh) for 2 people, **CAD 35,888** (~NRS 35.5 Lakh) for 3 people, up to **CAD 62,054** (~NRS 61.4 Lakh) for 7 people (+CAD 6,318 / ~NRS 6.3 Lakh for each additional family member).',
+        '**Living cost floor (from 1 September 2026):** **Canadian Dollars (CAD) 23,448** (~Nepalese Rupees / NRS 24.2 Lakh) for 1 person outside Quebec (QC), **CAD 29,192** (~NRS 30.1 Lakh) for 2 people, **CAD 35,888** (~NRS 37.0 Lakh) for 3 people, **CAD 43,572** (~NRS 44.9 Lakh) for 4 people (+CAD 6,318 / ~NRS 6.5 Lakh for each additional family member).',
         '**Additional funds required:** Must also prove funds for **first-year tuition fees** and **round-trip transportation** for yourself and accompanying family members, plus a credible financial plan for remaining study years.',
         '**Accepted proof:** Past 6 months of bank statements showing source of funds, tuition/housing payment receipts, education loan documents, scholarship/government funding letters, sponsor employment/income/tax records, or a Canadian Guaranteed Investment Certificate (GIC).',
       ],
@@ -419,10 +419,10 @@ export const DESTINATIONS: CountryGuide[] = [
       ],
       costsHeading: 'Key costs:',
       costs: [
-        'Study permit + biometrics fees: **Canadian Dollars (CAD) 150** (Study Permit) + **CAD 85** (biometrics) = **CAD 235** (~Nepalese Rupees / NRS 23,300).',
+        'Study permit + biometrics fees: **Canadian Dollars (CAD) 150** (Study Permit) + **CAD 85** (biometrics) = **CAD 235** (~Nepalese Rupees / NRS 24,200).',
         'Nepal No Objection Certificate (NOC) fee: **Nepalese Rupees (NRS) 2,000**.',
         'Medical exam & Visa Facilitation Services (VFS Global) service charges: roughly **Nepalese Rupees (NRS) 15,000–25,000** combined.',
-        'Tuition & living funds: varies by institution and province (typically CAD 18,000–35,000+/year, ~NRS 17.8–34.7+ Lakh/year tuition).',
+        'Tuition & living funds: varies by institution and province (typically CAD 18,000–35,000+/year, ~NRS 18.5–36.1+ Lakh/year tuition).',
       ],
     },
     counselling: {
@@ -577,18 +577,18 @@ export const DESTINATIONS: CountryGuide[] = [
     title: 'Denmark',
     visaPathway: 'Student Residence Permit – ST1',
     regionLabel: 'Nordic Europe',
-    lastVerified: 'Nov 2026',
+    lastVerified: 'Dec 2026',
     snapshot: [
       {
         label: 'Living Cost Benchmark',
-        value: 'DKK 7,426/mo (~NRS 1.46L)',
-        note: 'Danish Krone (DKK) 89,112/yr (~Nepalese Rupees / NRS 17.5 Lakh) in own name',
+        value: 'DKK 7,426/mo (~NRS 1.56L)',
+        note: 'Danish Krone (DKK) 89,112/yr (~Nepalese Rupees / NRS 18.7 Lakh) in own name',
         targetTab: '2',
       },
       {
         label: 'SIRI Permit Fee',
-        value: 'DKK 3,060 (~NRS 60K)',
-        note: 'Danish Agency for International Recruitment and Integration · ~Nepalese Rupees (NRS) 60,000 + VFS Global',
+        value: 'DKK 3,060 (~NRS 64.3K)',
+        note: 'Danish Agency for International Recruitment and Integration · ~Nepalese Rupees (NRS) 64,300 + VFS Global',
         targetTab: '5',
       },
       {
@@ -605,15 +605,15 @@ export const DESTINATIONS: CountryGuide[] = [
       },
     ],
     quickAnswer: {
-      cashBeforeFlyingNRS: 'NRS 7.5 – 17 Lakh (+ NRS 17.5L Own Bank)',
+      cashBeforeFlyingNRS: 'NRS 8 – 18 Lakh (+ NRS 18.7L Own Bank)',
       cashBreakdown: [
         'English Test + Nepal docs, No Objection Certificate (NOC), travel insurance & Visa Facilitation Services (VFS Global): ~Nepalese Rupees (NRS) 65,000–85,000',
-        '1st Semester Tuition Deposit: typically Danish Krone (DKK) 25,000–67,500 (~NRS 4.9–13.2 Lakh)',
-        'Danish Agency for International Recruitment and Integration (SIRI) Permit Fee: DKK 3,060 (~NRS 60,000) + one-way flight (~NRS 1.3–1.8 Lakh)',
+        '1st Semester Tuition Deposit: typically Danish Krone (DKK) 25,000–67,500 (~NRS 5.3–14.2 Lakh)',
+        'Danish Agency for International Recruitment and Integration (SIRI) Permit Fee: DKK 3,060 (~NRS 64,300) + one-way flight (~NRS 1.3–1.8 Lakh)',
       ],
-      bankBalanceShowNRS: 'NRS 17.5 Lakh (DKK 89,112) in Own Bank',
+      bankBalanceShowNRS: 'NRS 18.7 Lakh (DKK 89,112) in Own Bank',
       bankShowRule:
-        'Non-negotiable: Danish Krone (DKK) 89,112 (~NRS 17.5 Lakh) MUST sit in a bank account in the student’s own name (statement ≤ 30 days old); parents’ accounts are not accepted.',
+        'Non-negotiable: Danish Krone (DKK) 89,112 (~NRS 18.7 Lakh) MUST sit in a bank account in the student’s own name (statement ≤ 30 days old); parents’ accounts are not accepted.',
       totalTimeline: '4 – 6 months from application to flying',
     },
     notarizationDocs: [
@@ -683,13 +683,13 @@ export const DESTINATIONS: CountryGuide[] = [
       postStudyWork:
         '**Up to 3 years Job-Seeking / Establishment period** for higher education graduates from recognized Danish universities (verify degree tier eligibility).',
       dependentPolicy:
-        '**Depends on program tier:** Full Bachelor’s & Master’s degrees typically permit spouse accompaniment, while certain short Academy Profession (AP) tracks face SIRI restrictions—verify exact program eligibility before promising spouse visas.',
+        '**NO for Bachelor’s & Master’s (effective 1 October 2026):** Accompanying spouses, partners, and children are no longer eligible for residence permits on standard Bachelor’s/Master’s student applications submitted on or after 1 Oct 2026. **PhD students remain exempt** and may still bring family.',
       gapPolicy:
         '**Flexible on gap** if academic/work history is clear; **strict on prerequisite subject hours** (e.g., Math/English credits in +2 or Bachelor’s syllabi).',
       languageSummary:
         'International English Language Testing System (IELTS) 6.0–6.5 or Test of English as a Foreign Language (TOEFL iBT); strict subject-credit verification.',
       bankRuleSummary:
-        'Mandatory: Danish Krone (DKK) 89,112 (~Nepalese Rupees / NRS 17.5 Lakh) bank balance must sit in the student’s own bank account (statement issued ≤ 30 days).',
+        'Mandatory: Danish Krone (DKK) 89,112 (~Nepalese Rupees / NRS 18.7 Lakh) bank balance must sit in the student’s own bank account (statement issued ≤ 30 days).',
       sponsorIncomeRule:
         '**Account holder rule overrides sponsors:** Parents can gift/transfer funds into the **student’s own bank account**, because SIRI **rejects** statements held in a parent’s name. Keep transfer slip/sponsor relationship ready if asked.',
       studentFit: {
@@ -698,16 +698,17 @@ export const DESTINATIONS: CountryGuide[] = [
         englishOrWaiver:
           'IELTS **6.0–6.5** or TOEFL iBT. **No MOI waiver** for Nepal; subject credits (Math/Business) screened strictly.',
         bankAccountAndSponsor:
-          '**OWN BANK ACCOUNT ONLY:** Danish Krone (DKK) 89,112 (~NRS 17.5L), statement **≤ 30 days old** (parent’s account rejected).',
+          '**OWN BANK ACCOUNT ONLY:** Danish Krone (DKK) 89,112 (~NRS 18.7L), statement **≤ 30 days old** (parent’s account rejected).',
         spouseRule:
-          '**YES on Bachelor’s/Master’s**; restricted on select short AP diplomas (verify program tier on SIRI first).',
+          '**NO for Bachelor’s/Master’s** (since 1 Oct 2026) — **PhD students only** may bring accompanying family.',
         topRefusalTrap:
-          'Showing funds in a parent’s account instead of transferring DKK 89,112 (~NRS 17.5L) to the student’s own bank, or missing Bachelor’s course syllabi.',
+          'Showing funds in a parent’s account instead of transferring DKK 89,112 (~NRS 18.7L) to the student’s own bank, or missing Bachelor’s course syllabi.',
         borderlineBackup:
-          'If missing detailed syllabi or past Jan–Mar deadline → pivot to **United Kingdom (UK)** or **Finland (Spring)**.',
+          'If bringing a **spouse on Master’s** → pivot immediately to **Finland / Australia / Germany**. If past Jan–Mar deadline → **UK / Finland (Spring)**.',
       },
       redFlags: [
-        'Submitting a parent’s bank balance certificate instead of holding Danish Krone (DKK) 89,112 (~Nepalese Rupees / NRS 17.5 Lakh) in the student’s own bank account.',
+        'Submitting a parent’s bank balance certificate instead of holding Danish Krone (DKK) 89,112 (~Nepalese Rupees / NRS 18.7 Lakh) in the student’s own bank account.',
+        'Promising spouse/dependent visas to Bachelor’s or Master’s applicants (ended under Denmark’s 1 October 2026 rule; PhD only).',
         'Missing detailed Bachelor’s syllabus/course descriptions causing academic rejection during European Credit Transfer and Accumulation System (ECTS) credit screening.',
         'Missing the strict February/March Danish university application deadlines.',
       ],
@@ -724,14 +725,14 @@ export const DESTINATIONS: CountryGuide[] = [
         },
         {
           question: 'How are the funds in your personal bank account sourced and sustained?',
-          tip: 'Explain clearly how parents transferred DKK 89,112 (~NRS 17.5L) into the student’s own account and show matching family income.',
+          tip: 'Explain clearly how parents transferred DKK 89,112 (~NRS 18.7L) into the student’s own account and show matching family income.',
         },
       ],
       faqs: [
         {
-          question: 'Can I show Danish Krone (DKK) 89,112 (~Nepalese Rupees / NRS 17.5 Lakh) in my father’s or mother’s bank account?',
+          question: 'Can I show Danish Krone (DKK) 89,112 (~Nepalese Rupees / NRS 18.7 Lakh) in my father’s or mother’s bank account?',
           answer:
-            'No. The Danish Agency for International Recruitment and Integration (SIRI) strictly requires the DKK 89,112 (~NRS 17.5 Lakh) living funds to be held in a bank account in the student’s own name, with a bank statement issued within 30 days of submission.',
+            'No. The Danish Agency for International Recruitment and Integration (SIRI) strictly requires the DKK 89,112 (~NRS 18.7 Lakh) living funds to be held in a bank account in the student’s own name, with a bank statement issued within 30 days of submission.',
         },
         {
           question: 'Why do Danish universities ask for detailed subject syllabi?',
@@ -739,9 +740,9 @@ export const DESTINATIONS: CountryGuide[] = [
             'Danish universities match your previous Nepal subjects against European Credit Transfer and Accumulation System (ECTS) prerequisites (such as specific hours of Mathematics or Business/Information Technology coursework) before issuing admission.',
         },
         {
-          question: 'Can I bring my spouse to Denmark?',
+          question: 'Can I bring my spouse or children to Denmark?',
           answer:
-            'Spouse permits depend on the specific degree tier under current Danish Agency for International Recruitment and Integration (SIRI) rules. Full Bachelor’s and Master’s degrees typically allow family accompaniment, whereas certain short Academy Profession (AP) programs have restrictions—verify the program tier first.',
+            'No for Bachelor’s and Master’s applications submitted on or after **1 October 2026**—Denmark ended accompanying family residence permits for standard higher education students. Only **PhD students** retain the right to bring accompanying family members.',
         },
       ],
     },
@@ -772,7 +773,7 @@ export const DESTINATIONS: CountryGuide[] = [
         id: 'dk-4',
         category: 'Financial',
         stage: 'visa',
-        label: 'Student Own-Name Bank Statement (Danish Krone / DKK 89,112 · ~NRS 17.5L)',
+        label: 'Student Own-Name Bank Statement (Danish Krone / DKK 89,112 · ~NRS 18.7L)',
         detail: 'Issued within 30 days of Visa Facilitation Services (VFS Global) submission',
         expiryNote: 'Statement ≤30d old',
       },
@@ -781,7 +782,7 @@ export const DESTINATIONS: CountryGuide[] = [
         category: 'Government',
         stage: 'visa',
         label: 'Student Residence Permit Form (ST1) Part 1 & Part 2 + Case Order ID',
-        detail: 'Danish Agency for International Recruitment and Integration (SIRI) fee DKK 3,060 (~NRS 60,000) paid online',
+        detail: 'Danish Agency for International Recruitment and Integration (SIRI) fee DKK 3,060 (~NRS 64,300) paid online',
       },
       {
         id: 'dk-6',
@@ -803,18 +804,18 @@ export const DESTINATIONS: CountryGuide[] = [
     title: 'Finland',
     visaPathway: 'Residence Permit for Studies',
     regionLabel: 'Nordic Europe',
-    lastVerified: 'Nov 2026',
+    lastVerified: 'Dec 2026',
     snapshot: [
       {
         label: 'Liquid Living Funds',
-        value: 'EUR 9,600/yr (~NRS 14.2L)',
-        note: 'Euro (EUR) 800/mo (~Nepalese Rupees / NRS 1.18 Lakh/mo) in student own account',
+        value: 'EUR 9,600/yr (~NRS 15.2L)',
+        note: 'Euro (EUR) 800/mo (~Nepalese Rupees / NRS 1.26 Lakh/mo) in student own account',
         targetTab: '2',
       },
       {
         label: 'Migri Online Fee',
-        value: 'EUR 600 (~NRS 89K)',
-        note: 'Finnish Immigration Service (Migri) · ~Nepalese Rupees (NRS) 89,000 + Visa Facilitation Services (VFS Global)',
+        value: 'EUR 600 (~NRS 94.8K)',
+        note: 'Finnish Immigration Service (Migri) · ~Nepalese Rupees (NRS) 94,800 + Visa Facilitation Services (VFS Global)',
         targetTab: '5',
       },
       {
@@ -826,20 +827,20 @@ export const DESTINATIONS: CountryGuide[] = [
       {
         label: 'Core Anchor Docs',
         value: 'Health Insurance',
-        note: 'Euro (EUR) 120,000 (~NRS 1.78 Cr) (<2 yrs) / EUR 40,000 (~NRS 59.2L) (2+ yrs)',
+        note: 'Euro (EUR) 120,000 (~NRS 1.90 Cr) (<2 yrs) / EUR 40,000 (~NRS 63.2L) (2+ yrs)',
         targetTab: '4',
       },
     ],
     quickAnswer: {
-      cashBeforeFlyingNRS: 'NRS 8 – 18 Lakh (+ NRS 14.2L Own Bank)',
+      cashBeforeFlyingNRS: 'NRS 8.5 – 19 Lakh (+ NRS 15.2L Own Bank)',
       cashBreakdown: [
         'Entrance Exam / Scholastic Assessment Test (SAT) / English Test + Nepal docs, No Objection Certificate (NOC) & Visa Facilitation Services (VFS Global): ~Nepalese Rupees (NRS) 65,000–85,000',
-        '1st Year Tuition (after early-bird / scholarship waiver): typically Euro (EUR) 4,000–10,000 (~NRS 5.9–14.8 Lakh)',
-        'Finnish Immigration Service (Migri) Fee: EUR 600 (~NRS 89,000) + Health Insurance (~NRS 35,000–60,000) + flight (~NRS 1.3–1.8 Lakh)',
+        '1st Year Tuition (after early-bird / scholarship waiver): typically Euro (EUR) 4,000–10,000 (~NRS 6.3–15.8 Lakh)',
+        'Finnish Immigration Service (Migri) Fee: EUR 600 (~NRS 94,800) + Health Insurance (~NRS 35,000–65,000) + flight (~NRS 1.3–1.8 Lakh)',
       ],
-      bankBalanceShowNRS: 'NRS 14.2 Lakh (EUR 9,600) in Own Bank',
+      bankBalanceShowNRS: 'NRS 15.2 Lakh (EUR 9,600) in Own Bank',
       bankShowRule:
-        'Euro (EUR) 9,600 (~NRS 14.2 Lakh) must be liquid in the student’s own personal bank account with traceable transfer proof from sponsor income/savings.',
+        'Euro (EUR) 9,600 (~NRS 15.2 Lakh) must be liquid in the student’s own personal bank account with traceable transfer proof from sponsor income/savings.',
       totalTimeline: '4 – 6 months from Joint Application to flying',
     },
     notarizationDocs: [
@@ -872,7 +873,7 @@ export const DESTINATIONS: CountryGuide[] = [
     section4: {
       title: '4. Documents That Need to Be Prepared',
       items: [
-        '**Private health insurance policy:** Mandatory for study residence permits in Finland—must provide **at least Euro (EUR) 120,000** (~Nepalese Rupees / NRS 1.78 Crore) in medical treatment coverage if your study duration is under 2 years, or **at least EUR 40,000** (~NRS 59.2 Lakh) if 2 years or longer, with a deductible of no more than EUR 300 (~NRS 44,400).',
+        '**Private health insurance policy:** Mandatory for study residence permits in Finland—must provide **at least Euro (EUR) 120,000** (~Nepalese Rupees / NRS 1.90 Crore) in medical treatment coverage if your study duration is under 2 years, or **at least EUR 40,000** (~NRS 63.2 Lakh) if 2 years or longer, with a deductible of no more than EUR 300 (~NRS 47,400).',
         '**Application essays & Curriculum Vitae (CV):** Motivation letter / Statement of Purpose (SOP) and CV required during admission/permit stages.',
       ],
     },
@@ -889,10 +890,10 @@ export const DESTINATIONS: CountryGuide[] = [
       ],
       costsHeading: 'Key costs:',
       costs: [
-        'Finnish Immigration Service (Migri) online permit fee: **Euro (EUR) 600** (~Nepalese Rupees / NRS 89,000; paper application is higher), plus Visa Facilitation Services (VFS Global) fee.',
-        'Health insurance: varies by coverage length and insurer (~Euro / EUR 200–400+/year, ~NRS 29,600–59,200+/year).',
+        'Finnish Immigration Service (Migri) online permit fee: **Euro (EUR) 600** (~Nepalese Rupees / NRS 94,800; paper application is higher), plus Visa Facilitation Services (VFS Global) fee.',
+        'Health insurance: varies by coverage length and insurer (~Euro / EUR 200–400+/year, ~NRS 31,600–63,200+/year).',
         'Nepal No Objection Certificate (NOC) fee: **Nepalese Rupees (NRS) 2,000**.',
-        'Tuition fees: varies by institution and scholarship (often Euro / EUR 7,000–20,000+/year, ~NRS 10.4–29.6+ Lakh/year).',
+        'Tuition fees: varies by institution and scholarship (often Euro / EUR 7,000–20,000+/year, ~NRS 11.1–31.6+ Lakh/year).',
       ],
     },
     counselling: {
@@ -909,22 +910,22 @@ export const DESTINATIONS: CountryGuide[] = [
       postStudyWork:
         '**2-year Job-Seeking / Start-up Residence Permit** after graduating, with a clear permanent residence path via continuous Type-A permits.',
       dependentPolicy:
-        '**YES — Spouse & children allowed** with extra monthly proof (~Euro / EUR 700/mo, ~NRS 1.04L/mo spouse + EUR 500/mo, ~NRS 74K/mo first child). Spouses get **full unrestricted work rights**.',
+        '**YES — Spouse & children allowed** with extra monthly proof (~Euro / EUR 700/mo, ~NRS 1.11L/mo spouse + EUR 500/mo, ~NRS 79K/mo first child). Spouses get **full unrestricted work rights**.',
       gapPolicy:
         '**Gap rarely blocks admission** if you pass the University of Applied Sciences (UAS) entrance exam / Scholastic Assessment Test (SAT), though Migri still checks a clean CV/work timeline.',
       languageSummary:
         'International English Language Testing System (IELTS) 6.0–6.5 + often University of Applied Sciences (UAS) online entrance exam or Scholastic Assessment Test (SAT).',
       bankRuleSummary:
-        'Mandatory: Euro (EUR) 9,600/yr (~Nepalese Rupees / NRS 14.2 Lakh/yr) in student’s own bank account + traceable transfer from sponsor.',
+        'Mandatory: Euro (EUR) 9,600/yr (~Nepalese Rupees / NRS 15.2 Lakh/yr) in student’s own bank account + traceable transfer from sponsor.',
       sponsorIncomeRule:
-        '**Own-account + sponsor trail rule:** Euro (EUR) 9,600 (~NRS 14.2L) **must sit in the student’s own personal account**, AND you must attach the bank transfer slip + parent Ward Income / *Kar Chuktani* proving where the transferred money originated.',
+        '**Own-account + sponsor trail rule:** Euro (EUR) 9,600 (~NRS 15.2L) **must sit in the student’s own personal account**, AND you must attach the bank transfer slip + parent Ward Income / *Kar Chuktani* proving where the transferred money originated.',
       studentFit: {
         academicsAndGap:
           '+2 **60%+** (GPA 2.5+) + **UAS entrance exam or SAT**. Very **gap-friendly** if entrance score is strong.',
         englishOrWaiver:
           'IELTS **6.0–6.5** / PTE + mandatory UAS entrance exam or SAT score for most Bachelor’s.',
         bankAccountAndSponsor:
-          '**OWN BANK ACCOUNT:** EUR 9,600 (~NRS 14.2L) in student’s name + documented **sponsor transfer proof**.',
+          '**OWN BANK ACCOUNT:** EUR 9,600 (~NRS 15.2L) in student’s name + documented **sponsor transfer proof**.',
         spouseRule:
           '**YES — Spouse & children allowed** (+EUR 700/mo spouse) with **full work rights** for spouse.',
         topRefusalTrap:
@@ -935,7 +936,7 @@ export const DESTINATIONS: CountryGuide[] = [
       redFlags: [
         'Missing the narrow January Joint Application window on Studyinfo.fi.',
         'Holding Euro (EUR) 9,600 (~Nepalese Rupees / NRS 14.2 Lakh) in a parent’s account instead of the student’s personal account, or failing to attach the transfer receipt showing where the funds came from.',
-        'Buying basic travel insurance with a Euro (EUR) 30,000 (~NRS 44.4 Lakh) Schengen limit instead of a EUR 40,000 (~NRS 59.2 Lakh) / EUR 120,000 (~NRS 1.78 Crore) Finnish Immigration Service (Migri)-compliant policy.',
+        'Buying basic travel insurance with a Euro (EUR) 30,000 (~NRS 44.4 Lakh) Schengen limit instead of a EUR 40,000 (~NRS 63.2 Lakh) / EUR 120,000 (~NRS 1.90 Crore) Finnish Immigration Service (Migri)-compliant policy.',
       ],
       interviewQuestions: [
         {
@@ -951,14 +952,14 @@ export const DESTINATIONS: CountryGuide[] = [
         {
           question:
             'How will you prepare for the Finnish entrance exam / interview and winter living costs?',
-          tip: 'Show awareness of past UAS exam math/essay prep and realistic monthly EUR 800 (~NRS 1.18L) budgeting.',
+          tip: 'Show awareness of past UAS exam math/essay prep and realistic monthly EUR 800 (~NRS 1.26L) budgeting.',
         },
       ],
       faqs: [
         {
           question: 'Can my parents keep the Euro (EUR) 9,600 (~NRS 14.2 Lakh) in their own bank account?',
           answer:
-            'No. The Finnish Immigration Service (Migri) requires EUR 9,600 (~Nepalese Rupees / NRS 14.2 Lakh) to be in the student’s own personal bank account, along with proof of how the money got there (such as a documented transfer from your parents’ income/savings).',
+            'No. The Finnish Immigration Service (Migri) requires EUR 9,600 (~Nepalese Rupees / NRS 15.2 Lakh) to be in the student’s own personal bank account, along with proof of how the money got there (such as a documented transfer from your parents’ income/savings).',
         },
         {
           question: 'Are there scholarships or early-bird tuition discounts in Finland?',
@@ -968,7 +969,7 @@ export const DESTINATIONS: CountryGuide[] = [
         {
           question: 'Can my spouse come and work full-time in Finland?',
           answer:
-            'Yes. Finland allows accompanying spouses and children with extra living proof (~Euro / EUR 700/mo, ~NRS 1.04 Lakh for spouse + EUR 500/mo, ~NRS 74,000 for first child), and spouses receive unrestricted work rights.',
+            'Yes. Finland allows accompanying spouses and children with extra living proof (~Euro / EUR 700/mo, ~NRS 1.11 Lakh for spouse + EUR 500/mo, ~NRS 79,000 for first child), and spouses receive unrestricted work rights.',
         },
       ],
     },
@@ -985,7 +986,7 @@ export const DESTINATIONS: CountryGuide[] = [
         id: 'fi-2',
         category: 'Financial',
         stage: 'visa',
-        label: 'Student Own-Name Bank Account (Euro / EUR 9,600+ · ~NRS 14.2L+)',
+        label: 'Student Own-Name Bank Account (Euro / EUR 9,600+ · ~NRS 15.2L+)',
         detail: 'Plus proof of transfer from sponsor income',
         expiryNote: 'Fresh balance + transfer trail',
       },
@@ -994,7 +995,7 @@ export const DESTINATIONS: CountryGuide[] = [
         category: 'Prepared',
         stage: 'visa',
         label: 'Finnish Immigration Service (Migri)-Compliant Health Insurance',
-        detail: 'Euro (EUR) 40,000 (~NRS 59.2L) (2+ yrs) or EUR 120,000 (~NRS 1.78Cr) (<2 yrs), deductible ≤ EUR 300 (~NRS 44,400)',
+        detail: 'Euro (EUR) 40,000 (~NRS 59.2L) (2+ yrs) or EUR 120,000 (~NRS 1.78Cr) (<2 yrs), deductible ≤ EUR 300 (~NRS 47,400)',
       },
       {
         id: 'fi-4',
@@ -1018,13 +1019,244 @@ export const DESTINATIONS: CountryGuide[] = [
     },
   },
   {
-    id: 'india',
+    id: 'germany',
     index: '05',
+    navName: 'Germany',
+    title: 'Germany',
+    visaPathway: 'National Study Visa (Category D)',
+    regionLabel: 'Central Europe (Schengen)',
+    lastVerified: 'Dec 2026',
+    snapshot: [
+      {
+        label: 'Blocked Account (Sperrkonto)',
+        value: 'EUR 11,904/yr (~NRS 18.8L)',
+        note: 'Euro (EUR) 992/mo (~Nepalese Rupees / NRS 1.57 Lakh/mo) locked for 12 months',
+        targetTab: '2',
+      },
+      {
+        label: 'National Visa Fee',
+        value: 'EUR 75 (~NRS 11.9K)',
+        note: 'German Embassy Kathmandu / Consular Services Portal (~Nepalese Rupees / NRS 11,850)',
+        targetTab: '5',
+      },
+      {
+        label: 'Nepal No Objection Certificate (NOC)',
+        value: 'Required (NRS 2,000)',
+        note: 'Nepalese Rupees (NRS); required before blocked-account FX transfer',
+        targetTab: '3',
+      },
+      {
+        label: 'Public Uni Tuition',
+        value: 'EUR 0 (excl. fees)',
+        note: 'Only EUR 250–350/sem contribution (~NRS 39.5K–55.3K); EUR 1,500/sem in Baden-Württemberg',
+        targetTab: '5',
+      },
+    ],
+    quickAnswer: {
+      cashBeforeFlyingNRS: 'NRS 2.5 – 6 Lakh (+ NRS 18.8L Blocked)',
+      cashBreakdown: [
+        'IELTS / Goethe German exam, Uni-Assist applications, document translation/notarization & No Objection Certificate (NOC): ~Nepalese Rupees (NRS) 45,000–95,000',
+        'Blocked Account (Sperrkonto) opening fee + 1st semester contribution (*Semesterbeitrag*): Euro (EUR) 350–500 (~NRS 55,300–79,000); private/Baden-Württemberg tuition higher',
+        'Visa fee EUR 75 (~NRS 11,850) + incoming travel health insurance (~NRS 15,000–25,000) + one-way flight (~NRS 1.1–1.6 Lakh)',
+      ],
+      bankBalanceShowNRS: 'NRS 18.8 Lakh (EUR 11,904) Blocked Account',
+      bankShowRule:
+        'Euro (EUR) 11,904 (~NRS 18.8 Lakh) must be wired from Nepal (after MoEST NOC) into a German-approved Blocked Account (*Sperrkonto* via Expatrio, Fintiba, or Coracle) before your visa appointment—or covered by a full scholarship / *Verpflichtungserklärung*.',
+      totalTimeline: '6 – 12 months (includes embassy waiting list)',
+    },
+    notarizationDocs: [
+      'SEE, +2 & Bachelor’s Transcripts / Certificates (notarized English/German copies; check Uni-Assist / Embassy attestation rules)',
+      'Birth / Citizenship / Relationship Certificate (*Nata Pramanit*) (notarized translation if required for family sponsorship or spouse reunion)',
+      'Goethe-Zertifikat / TestDaF or English test certificate + official Blocked Account confirmation letter',
+    ],
+    section1: {
+      title: '1. Academic Qualification and Documents',
+      items: [
+        "**Bachelor’s pathway (important for Nepal):** Nepal’s NEB +2 is **12 years** of schooling (German *Abitur* is 13 years), so most Nepali +2 graduates enter a **1-year *Studienkolleg* (preparatory college)** after passing the entrance exam (*Aufnahmeprüfung*), or apply directly after completing **1 year of a recognized Bachelor’s degree** in Nepal.",
+        "**Master’s pathway:** Relevant 3- or 4-year Bachelor’s degree (typically 65%–70%+ / CGPA 2.8–3.0+ for competitive public universities; check recognition via **anabin / Uni-Assist**).",
+        '**Language proficiency:** English-taught programs typically require **IELTS Academic 6.0–6.5** (or TOEFL iBT 80–90+); German-taught programs and *Studienkolleg* generally require **German B1–B2** (for *Studienkolleg*) or **C1 / TestDaF / DSH** (for direct admission) from recognized providers such as **Goethe-Zentrum Kathmandu** or **ÖSD**.',
+        '**APS note:** Currently, **APS certification is mandatory for India, China, and Vietnam**—verify the latest German Embassy Kathmandu checklist before applying in case rules update for Nepali credentials.',
+      ],
+    },
+    section2: {
+      title: '2. Financial Documents and Requirements',
+      items: [
+        "**Blocked Account (*Sperrkonto*) floor:** **Euro (EUR) 11,904/year** (~Nepalese Rupees / NRS 17.6 Lakh; **EUR 992/month**, ~NRS 1.47 Lakh/month) deposited via SWIFT from a Nepali bank account (using MoEST NOC) into an approved provider (**Expatrio, Fintiba, or Coracle**). You receive EUR 992/month after registering your address and activating a German bank account.",
+        '**Alternatives to a Blocked Account:** Full public scholarship (e.g., **DAAD**) covering at least EUR 992/month, or a formal obligation letter (*Verpflichtungserklärung*) issued by a resident sponsor at a German immigration office (*Ausländerbehörde*).',
+        '**Tuition proof (where applicable):** Most public universities charge **EUR 0 tuition** (only a EUR 250–350/semester *Semesterbeitrag*). For **Baden-Württemberg** (EUR 1,500/sem), **TU Munich (selected non-EU programs)**, or **private universities**, attach proof of first-year tuition payment or extra funds.',
+      ],
+    },
+    section3: {
+      title: '3. Government-Issued Documents',
+      items: [
+        '**Passport & civil records:** Valid Nepali e-Passport (minimum 12 months validity with at least 2 blank pages), biometric visa photos (35×45 mm), Nepali Citizenship Certificate, and Nepal Ministry of Education, Science and Technology (MoEST) **No Objection Certificate (NOC)** (`noc.moest.gov.np`, mandatory before transferring blocked-account funds via Nepali commercial banks).',
+        '**Embassy digital filing:** Online National Visa (Category D) application via the official **German Consular Services Portal** (*Auslandsportal*), including preliminary document upload before receiving your **German Embassy Kathmandu** (Gyaneshwor) appointment slot.',
+        '**Note for spouse/family reunion:** Requires legalized/verified Marriage Certificate, proof of adequate living space in Germany, and **Goethe/ÖSD A1 German certificate** for the dependent spouse.',
+      ],
+    },
+    section4: {
+      title: '4. Documents That Need to Be Prepared',
+      items: [
+        '**Incoming & Statutory Health Insurance:** Incoming travel health insurance (minimum EUR 30,000 Schengen/national coverage from arrival until enrollment) **plus** confirmation of German statutory student health insurance (e.g., **TK, AOK, Barmer** — ~EUR 140–160/month, ~NRS 22,100–25,300/mo) for university matriculation.',
+        '**Motivation Letter (*Motivationsschreiben*) & Tabular CV:** Clear, course-specific essay explaining why Germany, why that exact curriculum/modules, and post-graduation plans (avoid generic templates), plus a reverse-chronological CV with zero unexplained gaps.',
+        '**Admission / Conditional Offer Letter:** Unconditional university admission, *Studienkolleg* invitation (*Einladung zur Aufnahmeprüfung*), or uni-assist *VPD* documentation matching your intake.',
+      ],
+    },
+    section5: {
+      title: '5. Process Flow and Cost',
+      stepsHeading: 'Step-by-step flow:',
+      steps: [
+        'Shortlist public/private universities via **DAAD.de** and check **anabin** recognition; complete IELTS or Goethe German exams.',
+        'Apply directly or via **Uni-Assist** (start 6–9 months early); secure your university admission letter or *Studienkolleg* invitation.',
+        'Apply for Nepal **No Objection Certificate (NOC)** (`noc.moest.gov.np`) using your offer letter.',
+        'Open a **Blocked Account (*Sperrkonto*)** (Expatrio, Fintiba, or Coracle) and wire **Euro (EUR) 11,904** (~NRS 17.6 Lakh) + provider fee from Nepal, then purchase incoming travel + statutory health insurance.',
+        'Submit your Category D study visa online via the **German Consular Services Portal** and join the **German Embassy Kathmandu** waiting list.',
+        'Attend your Kathmandu embassy appointment with originals, give biometrics, pay **EUR 75** (~NRS 11,850) in NRS equivalent, and receive your visa sticker.',
+      ],
+      costsHeading: 'Key costs:',
+      costs: [
+        'National Study Visa (Category D) fee: **Euro (EUR) 75** (~Nepalese Rupees / NRS 11,100, payable in NPR at embassy rate; non-refundable).',
+        'Blocked Account setup fee: typically **Euro (EUR) 50–150** + small monthly maintenance fee (~EUR 5–6/mo).',
+        'Public university semester contribution (*Semesterbeitrag*): **Euro (EUR) 250–350/semester** (~NRS 37,000–51,800, often includes local transit ticket); private universities typically **EUR 8,000–15,000+/year** (~NRS 12.6–23.7+ Lakh/year).',
+        'Nepal No Objection Certificate (NOC) fee: **Nepalese Rupees (NRS) 2,000**; Uni-Assist fee: **EUR 75** first application + **EUR 30** each additional.',
+      ],
+    },
+    counselling: {
+      intakes: ['October (Winter Semester — Main Intake)', 'April (Summer Semester — Secondary)'],
+      intakeCutoffs:
+        'Apply **May–July 15** for **Winter (Oct)** intake · **Nov–Jan 15** for **Summer (Apr)** intake (earlier for DAAD/private deadlines).',
+      leadTimeMonths: 'Start 9–12 months ahead (German Embassy Kathmandu queue + uni-assist review take time)',
+      processingTime:
+        '4–12 weeks after embassy biometrics appointment (plus online Consular Services Portal waiting-list time)',
+      partTimeWork:
+        '**140 full days or 280 half days per calendar year** (or up to **20 hrs/week** during semesters; academic student-assistant *HiWi* jobs often exempt from the cap).',
+      partTimeReality:
+        'Reality check: Minimum wage covers basic living costs easily if you land a job, **but German A2–B1 dramatically unlocks part-time roles** outside big English-speaking cities.',
+      postStudyWork:
+        '**18-month Job-Seeker Residence Permit** after graduating with unrestricted work rights, transitioning smoothly to a **Skilled Worker Permit** or **EU Blue Card** and permanent residency.',
+      dependentPolicy:
+        '**YES (with strict hurdles) — Spouse & children via Family Reunion** after primary student settles, requiring **Goethe/ÖSD A1 German**, sufficient apartment size (*Wohnraum*), and extra financial proof. Takes 3+ months.',
+      gapPolicy:
+        '**Public universities focus heavily on grades & relevant credits**—moderate study gaps (1–4 yrs) with documented work experience are usually fine for Master’s, provided your CV has zero unexplained periods.',
+      languageSummary:
+        'English-taught: **IELTS 6.0–6.5** (public competitive) · German-taught / *Studienkolleg*: **Goethe/ÖSD B1–C1**.',
+      bankRuleSummary:
+        'Mandatory: **Euro (EUR) 11,904 (~NRS 17.6 Lakh)** wired into a German-approved Blocked Account (*Sperrkonto*), or full DAAD scholarship / *Verpflichtungserklärung*.',
+      sponsorIncomeRule:
+        '**Clean remittance rule:** Unlike Australia/UK, the embassy primarily checks the **Blocked Account confirmation letter**—no 6-month sponsor balance floor—but Nepali commercial banks still require MoEST NOC and basic source-of-funds/relationship proof to remit EUR 11,904 abroad.',
+      studentFit: {
+        academicsAndGap:
+          'Master’s: **65%–70%+** Bachelor’s (gap OK with work proof). Bachelor’s: **+2 needs 1 yr *Studienkolleg*** or 1 yr Nepal Bachelor’s.',
+        englishOrWaiver:
+          'IELTS **6.0–6.5** (English track) or **Goethe B1–C1** (German track). Very low acceptance of MOI waivers.',
+        bankAccountAndSponsor:
+          '**BLOCKED ACCOUNT:** EUR 11,904 (~NRS 18.8L) in **Expatrio / Fintiba / Coracle**; no sponsor bank aging rule at embassy.',
+        spouseRule:
+          '**LATER VIA FAMILY REUNION** — spouse needs **A1 German**, housing proof & extra funds (3+ mo processing).',
+        topRefusalTrap:
+          'Choosing an irrelevant private degree with weak motivation letter, missing embassy waiting-list lead time, or submitting incomplete *Studienkolleg* German certificates.',
+        borderlineBackup:
+          'If lower Bachelor’s GPA or missed public deadline → target **private Hochschule / summer intake** or pivot to **Finland / Denmark**.',
+      },
+      redFlags: [
+        'Applying directly for a German Bachelor’s with only Nepal NEB +2 (12 yrs) without planning for **Studienkolleg** or 1 year of a Nepali Bachelor’s.',
+        'Waiting too late to join the **German Embassy Kathmandu / Consular Services Portal** waiting list—students frequently miss semester start dates.',
+        'Using generic copy-pasted motivation letters (*Motivationsschreiben*) or picking an unrelated private-university program just to get a visa.',
+      ],
+      interviewQuestions: [
+        {
+          question:
+            'Why did you choose this specific German university and how do its modules match your previous degree?',
+          tip: 'Name 2–3 exact course modules, thesis focus, or labs from the university curriculum and connect them directly to your academic background.',
+        },
+        {
+          question:
+            'Do you plan to learn German, and how will you cover your living expenses beyond the first year?',
+          tip: 'Reference your EUR 992/month Blocked Account payout, realistic city rent plan, and concrete plan to learn German (A1/A2+) for daily life and jobs.',
+        },
+        {
+          question:
+            'What are your career plans after graduating from this program?',
+          tip: 'Show clear industry roles/domains aligned with the degree—honest mention of gaining practical experience or returning to Nepal’s growing tech/engineering sectors is fine.',
+        },
+      ],
+      faqs: [
+        {
+          question: 'Is public university tuition really free in Germany for Nepali students?',
+          answer:
+            'Yes, most public universities across 15 of Germany’s 16 federal states charge **EUR 0 tuition** for international students—you only pay a semester contribution (*Semesterbeitrag*) of around EUR 250–350 (~NRS 37K–52K). Exceptions include **Baden-Württemberg** (EUR 1,500/semester) and selected non-EU tuition programs (e.g., at TU Munich).',
+        },
+        {
+          question: 'Can I go straight to a Bachelor’s degree in Germany after Nepal +2?',
+          answer:
+            'Usually no. Because Nepal’s NEB +2 represents 12 years of schooling while Germany requires 13 years (*Abitur*), most Nepali +2 graduates must either complete a **1-year *Studienkolleg*** in Germany (requires German B1/B2 and an entrance exam) or finish **1 successful year of a recognized Bachelor’s** in Nepal before applying.',
+        },
+        {
+          question: 'How does the EUR 11,904 Blocked Account (*Sperrkonto*) work?',
+          answer:
+            'You open a digital account with a German-approved provider (such as Expatrio, Fintiba, or Coracle), obtain your MoEST NOC, and SWIFT-transfer **EUR 11,904** (~NRS 18.8 Lakh) from Nepal. The money stays in your name and pays out **EUR 992/month** into your German current account once you arrive and register your address.',
+        },
+      ],
+    },
+    checklist: [
+      {
+        id: 'de-1',
+        category: 'Academic',
+        stage: 'offer',
+        label: 'Academic Transcripts + University / Studienkolleg Admission Letter',
+        detail: 'Plus uni-assist VPD if required; note +2 students need Studienkolleg or 1 yr Nepal Bachelor’s',
+        requiresNotarization: true,
+      },
+      {
+        id: 'de-2',
+        category: 'Academic',
+        stage: 'offer',
+        label: 'Language Certificate (IELTS Academic or Goethe/ÖSD German)',
+        detail: 'IELTS 6.0–6.5 for English track, or B1–C1 German for German track / Studienkolleg',
+      },
+      {
+        id: 'de-3',
+        category: 'Financial',
+        stage: 'visa',
+        label: 'Blocked Account (*Sperrkonto*) Confirmation (EUR 11,904 · ~NRS 18.8L)',
+        detail: 'Expatrio, Fintiba, or Coracle payout certificate (EUR 992/mo), or DAAD scholarship / *Verpflichtungserklärung*',
+        expiryNote: 'Must be funded before visa slot',
+      },
+      {
+        id: 'de-4',
+        category: 'Prepared',
+        stage: 'visa',
+        label: 'Course-Specific Motivation Letter (*Motivationsschreiben*) & Tabular CV',
+        detail: 'Chronological CV with zero unexplained gaps + clear program rationale',
+      },
+      {
+        id: 'de-5',
+        category: 'Prepared',
+        stage: 'visa',
+        label: 'Incoming Travel + Statutory Student Health Insurance (TK / AOK / Barmer)',
+        detail: 'Covers arrival window plus full semester matriculation requirement',
+      },
+      {
+        id: 'de-6',
+        category: 'Government',
+        stage: 'visa',
+        label: 'MoEST No Objection Certificate (NOC) & Consular Services Portal Filing',
+        detail: 'NOC needed for FX transfer; pay EUR 75 (~NRS 11,850) fee at German Embassy Kathmandu appointment',
+      },
+    ],
+    calculator: {
+      currency: 'EUR',
+      livingFloorSingle: 11904,
+    },
+  },
+  {
+    id: 'india',
+    index: '06',
     navName: 'India',
     title: 'India',
     visaPathway: 'Open-Border Academic Admission',
     regionLabel: 'South Asia',
-    lastVerified: 'Nov 2026',
+    lastVerified: 'Dec 2026',
     snapshot: [
       {
         label: 'Minimum Bank Balance',
@@ -1232,17 +1464,17 @@ export const DESTINATIONS: CountryGuide[] = [
   },
   {
     id: 'japan',
-    index: '06',
+    index: '07',
     navName: 'Japan',
     title: 'Japan',
     visaPathway: 'Student Visa via Certificate of Eligibility – COE',
     regionLabel: 'East Asia',
-    lastVerified: 'Nov 2026',
+    lastVerified: 'Dec 2026',
     snapshot: [
       {
         label: 'Financial Capacity',
-        value: 'JPY 2M–3M (~NRS 18–27L)',
-        note: 'Japanese Yen (JPY) (~Nepalese Rupees / NRS 18.2–27.3 Lakh) + income proof',
+        value: 'JPY 2M–3M (~NRS 18.4–27.6L)',
+        note: 'Japanese Yen (JPY) (~Nepalese Rupees / NRS 18.4–27.6 Lakh) + income proof',
         targetTab: '2',
       },
       {
@@ -1271,9 +1503,9 @@ export const DESTINATIONS: CountryGuide[] = [
         '6-Month to 1-Year Tuition (paid AFTER Certificate of Eligibility / COE approval): typically Japanese Yen (JPY) 500,000–900,000 (~NRS 4.6–8.2 Lakh) + hostel deposit',
         'One-way flight + initial landing pocket money: ~NRS 1.8–2.6 Lakh',
       ],
-      bankBalanceShowNRS: 'NRS 18.2 – 27.3 Lakh (JPY 2M–3M)',
+      bankBalanceShowNRS: 'NRS 18.4 – 27.6 Lakh (JPY 2M–3M)',
       bankShowRule:
-        'Must show Japanese Yen (JPY) 2,000,000–3,000,000 (~NRS 18.2–27.3 Lakh) liquid bank balance backed by 3 years of sponsor tax and income records.',
+        'Must show Japanese Yen (JPY) 2,000,000–3,000,000 (~NRS 18.4–27.6 Lakh) liquid bank balance backed by 3 years of sponsor tax and income records.',
       totalTimeline: '5 – 7 months (including 1–3 months COE processing)',
     },
     notarizationDocs: [
@@ -1293,7 +1525,7 @@ export const DESTINATIONS: CountryGuide[] = [
     section2: {
       title: '2. Financial Documents and Requirements',
       items: [
-        '**Financial capacity:** Typically requires showing **Japanese Yen (JPY) 2,000,000 – 3,000,000** (~Nepalese Rupees / NRS 18.2–27.3 Lakh) in liquid bank funds to cover first-year tuition and living expenses, with clear proof of how the funds were earned and accumulated.',
+        '**Financial capacity:** Typically requires showing **Japanese Yen (JPY) 2,000,000 – 3,000,000** (~Nepalese Rupees / NRS 18.4–27.6 Lakh) in liquid bank funds to cover first-year tuition and living expenses, with clear proof of how the funds were earned and accumulated.',
         "**Sponsor income & tax proof:** Sponsor's bank balance certificate, bank statements, occupation/business proof, and multi-year (usually 3-year) income/tax documents matching the declared income.",
       ],
     },
@@ -1302,6 +1534,7 @@ export const DESTINATIONS: CountryGuide[] = [
       items: [
         "**Certificate of Eligibility (COE):** Applied for on your behalf by the Japanese school with the Immigration Services Agency of Japan (ISA) and issued as a digital/physical COE (valid for 3 months from issuance; entry into Japan must occur before expiry).",
         '**Nepal civil, tax & No Objection Certificate (NOC) records:** Valid Nepali passport (with blank visa pages), Citizenship Certificate, Ward Relationship Certificate (*Nata Pramanit*), Birth Certificate, sponsor citizenship/tax/income documents, and Nepal Ministry of Education, Science and Technology (MoEST) **No Objection Certificate (NOC)** (Japan is the **only country** eligible for a standalone language-course NOC).',
+        '**Mandatory JPETS Tuberculosis (TB) Screening:** Applicants from Nepal must complete the **Japan Pre-Entry Tuberculosis Screening (JPETS)** at an embassy-designated panel clinic (such as **IOM Nepal**; valid for 180 days, ~US Dollars / USD 68 / ~NRS 10,000) prior to visa filing.',
       ],
     },
     section4: {
@@ -1318,14 +1551,16 @@ export const DESTINATIONS: CountryGuide[] = [
       steps: [
         'Pass A1/required Japanese language assessment (Japanese-Language Proficiency Test / JLPT N5, Japan Foundation Test for Basic Japanese / JFT-Basic A1, or Nihongo Achievement Test / NAT-TEST 5Q) or school interview and submit application documents to the Japanese school.',
         'School submits your **Certificate of Eligibility (COE)** application to the Immigration Services Agency of Japan (ISA) — typically takes 1–3 months.',
+        'Complete the mandatory **Japan Pre-Entry Tuberculosis Screening (JPETS)** at an approved panel clinic (e.g., IOM Nepal).',
         'Once the Certificate of Eligibility (COE) is approved, pay required tuition (often 6–12 months) and obtain Nepal **No Objection Certificate (NOC)** (`noc.moest.gov.np`).',
-        'Submit visa application with original/valid Certificate of Eligibility (COE) and supporting documents at the **Japan Visa Application Centre (Visa Facilitation Services / VFS Global Kathmandu)**.',
+        'Submit visa application with original/valid Certificate of Eligibility (COE), JPETS TB clearance, and supporting documents at the **Japan Visa Application Centre (Visa Facilitation Services / VFS Global Kathmandu)**.',
         'Collect passport with visa (~6 working days standard processing if no extra checks) and enter Japan before Certificate of Eligibility (COE) expiry.',
       ],
       costsHeading: 'Key costs:',
       costs: [
         'Certificate of Eligibility (COE) application to Japanese Immigration: **Japanese Yen (JPY) 0 (NRS 0)** (free).',
         'Visa + Visa Facilitation Services (VFS Global) Kathmandu fee: **Nepalese Rupees (NRS) 16,320** (NRS 13,890 visa fee + NRS 2,430 VFS Global fee, revised June 2026).',
+        'JPETS Pre-Entry Tuberculosis (TB) Screening (IOM Nepal): roughly **US Dollars (USD) 68** (~NRS 10,000, valid 180 days).',
         'Nepal No Objection Certificate (NOC) fee: **Nepalese Rupees (NRS) 2,000**.',
         'Tuition & translations: varies by school/city (typically Nepalese Rupees / NRS 7–12+ Lakh/year tuition plus document translation/remittance charges).',
       ],
@@ -1351,7 +1586,7 @@ export const DESTINATIONS: CountryGuide[] = [
       languageSummary:
         'A1-level Japanese test (Japanese-Language Proficiency Test / JLPT N5, Japan Foundation Test for Basic Japanese / JFT-Basic A1, or Nihongo Achievement Test / NAT-TEST 5Q) mandatory for language schools.',
       bankRuleSummary:
-        'Japanese Yen (JPY) 2M–3M (~Nepalese Rupees / NRS 18.2–27.3 Lakh) liquid funds + 3-year matching sponsor income/tax history.',
+        'Japanese Yen (JPY) 2M–3M (~Nepalese Rupees / NRS 18.4–27.6 Lakh) liquid funds + 3-year matching sponsor income/tax history.',
       sponsorIncomeRule:
         '**Accepted sponsors:** Parents (strongly preferred) or grandparents/immediate relatives with **3 consecutive years** of Tax Clearance (*Kar Chuktani*) & Ward Annual Income. **Strict match rule:** Every date, spelling, and bank accumulation pattern is audited by Japanese Immigration—mismatched translations cause COE refusal.',
       studentFit: {
@@ -1360,7 +1595,7 @@ export const DESTINATIONS: CountryGuide[] = [
         englishOrWaiver:
           '**NO IELTS needed** for language track, but **A1 Japanese test (JLPT N5 / JFT / NAT 5Q) MANDATORY** (150-hr certificate alone rejected).',
         bankAccountAndSponsor:
-          '**JPY 2M–3M (~NRS 18.2–27.3L)** bank balance + **3-year sponsor tax & income trail** (Japanese translations).',
+          '**JPY 2M–3M (~NRS 18.4–27.6L)** bank balance + **3-year sponsor tax & income trail** (Japanese translations).',
         spouseRule:
           '**NO on language school visa.** Possible only later during full-time degree study with proven income.',
         topRefusalTrap:
@@ -1428,7 +1663,7 @@ export const DESTINATIONS: CountryGuide[] = [
         id: 'jp-3',
         category: 'Financial',
         stage: 'offer',
-        label: 'Japanese Yen (JPY) 2M–3M (~NRS 18.2–27.3L) Bank Balance & 3-Year Tax/Income Docs',
+        label: 'Japanese Yen (JPY) 2M–3M (~NRS 18.4–27.6L) Bank Balance & 3-Year Tax/Income Docs',
         detail: 'Demonstrate gradual fund accumulation; translate & notarize tax/income docs',
         requiresNotarization: true,
         expiryNote: 'Consistent 3-yr tax trail',
@@ -1452,8 +1687,8 @@ export const DESTINATIONS: CountryGuide[] = [
         id: 'jp-6',
         category: 'Government',
         stage: 'visa',
-        label: 'Ministry of Education (MoEST) No Objection Certificate (NOC) & Visa Facilitation Services (VFS Global) Kathmandu Filing',
-        detail: 'Nepalese Rupees (NRS) 16,320 visa + VFS Global fee',
+        label: 'Ministry of Education (MoEST) No Objection Certificate (NOC), JPETS TB Clearance & VFS Global Filing',
+        detail: 'JPETS TB report (~USD 68 / 180d valid) + NRS 16,320 visa & VFS Global fee',
       },
     ],
     calculator: {
@@ -1463,22 +1698,22 @@ export const DESTINATIONS: CountryGuide[] = [
   },
   {
     id: 'new-zealand',
-    index: '07',
+    index: '08',
     navName: 'New Zealand',
     title: 'New Zealand',
     visaPathway: 'Fee Paying Student Visa',
     regionLabel: 'Oceania',
-    lastVerified: 'Nov 2026',
+    lastVerified: 'Dec 2026',
     snapshot: [
       {
         label: '12-Month Living Floor',
-        value: 'NZD 20,000 (~NRS 16.2L)',
-        note: 'New Zealand Dollars (NZD) (~NRS 16.2 Lakh) via ANZ Funds Transfer Scheme (FTS) + tuition',
+        value: 'NZD 20,000 (~NRS 17.2L)',
+        note: 'New Zealand Dollars (NZD) (~NRS 17.2 Lakh) via ANZ Funds Transfer Scheme (FTS) + tuition',
         targetTab: '2',
       },
       {
         label: 'Visa Charge (INZ)',
-        value: 'NZD 850 (~NRS 68.9K)',
+        value: 'NZD 850 (~NRS 73.1K)',
         note: 'New Zealand Dollars (NZD) (~NRS 68,850 incl. NZD 100 IVL) + VFS Global fee',
         targetTab: '5',
       },
@@ -1500,11 +1735,11 @@ export const DESTINATIONS: CountryGuide[] = [
       cashBreakdown: [
         'English Test (IELTS / PTE), Nepal docs, No Objection Certificate (NOC), eMedical & Police Clearance (PCC), Visa Facilitation Services (VFS Global) & Immigration New Zealand (INZ) Visa Fee (NZD 850 / ~NRS 68,850): ~Nepalese Rupees (NRS) 1.1–1.3 Lakh',
         '1st-Year Tuition Fee (remitted AFTER Approval in Principle / AIP): typically New Zealand Dollars (NZD) 22,000–38,000 (~NRS 17.8–30.8 Lakh; varies by university vs Te Pūkenga / Private Training Establishment)',
-        'Mandatory ANZ Bank Funds Transfer Scheme (FTS) Living Deposit (transferred AFTER AIP, released monthly to you in New Zealand): NZD 20,000 (~NRS 16.2 Lakh) + one-way flight (~NRS 1.3–1.7 Lakh)',
+        'Mandatory ANZ Bank Funds Transfer Scheme (FTS) Living Deposit (transferred AFTER AIP, released monthly to you in New Zealand): NZD 20,000 (~NRS 17.2 Lakh) + one-way flight (~NRS 1.3–1.7 Lakh)',
       ],
       bankBalanceShowNRS: 'NRS 36 – 52+ Lakh (6-Month Clean Source + AIP FTS)',
       bankShowRule:
-        'At visa lodgement, prove liquid "A"-class savings/FD (6+ month genuine trail) or sanctioned education loan covering 1st-year tuition + NZD 20,000 (~NRS 16.2L) living + NZD 2,000 (~NRS 1.6L) onward travel. After AIP, remit 1st-year tuition + NZD 20,000 into ANZ FTS before final eVisa issue.',
+        'At visa lodgement, prove liquid "A"-class savings/FD (6+ month genuine trail) or sanctioned education loan covering 1st-year tuition + NZD 20,000 (~NRS 17.2L) living + NZD 2,000 (~NRS 1.72L) onward travel. After AIP, remit 1st-year tuition + NZD 20,000 into ANZ FTS before final eVisa issue.',
       totalTimeline: '4 – 6 months from Offer of Place to flying',
     },
     notarizationDocs: [
@@ -1525,8 +1760,8 @@ export const DESTINATIONS: CountryGuide[] = [
     section2: {
       title: '2. Financial Documents and Requirements',
       items: [
-        '**12-month living cost floor:** **New Zealand Dollars (NZD) 20,000/year** (~Nepalese Rupees / NRS 16.2 Lakh) for tertiary and English-language students (**NZD 1,667/month**, ~NRS 1.35 Lakh/month for courses under 12 months; **NZD 17,000/year** for Years 1–13 school students), **plus** full first-year tuition fees and **NZD 2,000** (~NRS 1.62 Lakh) onward/return travel funds (or prepaid return ticket).',
-        '**Mandatory Funds Transfer Scheme (FTS) for Nepal:** Immigration New Zealand (INZ) places Nepal under the **Funds Transfer Scheme (FTS)**. After you receive **Approval in Principle (AIP)**, you open an FTS savings account online with **ANZ Bank New Zealand** and wire **NZD 20,000** (~NRS 16.2 Lakh) from Nepal. Once you arrive and activate the account in New Zealand, ANZ releases **~NZD 1,667/month** into your everyday account over 12 months.',
+        '**12-month living cost floor:** **New Zealand Dollars (NZD) 20,000/year** (~Nepalese Rupees / NRS 17.2 Lakh) for tertiary and English-language students (**NZD 1,667/month**, ~NRS 1.43 Lakh/month for courses under 12 months; **NZD 17,000/year** for Years 1–13 school students), **plus** full first-year tuition fees and **NZD 2,000** (~NRS 1.72 Lakh) onward/return travel funds (or prepaid return ticket).',
+        '**Mandatory Funds Transfer Scheme (FTS) for Nepal:** Immigration New Zealand (INZ) places Nepal under the **Funds Transfer Scheme (FTS)**. After you receive **Approval in Principle (AIP)**, you open an FTS savings account online with **ANZ Bank New Zealand** and wire **NZD 20,000** (~NRS 17.2 Lakh) from Nepal. Once you arrive and activate the account in New Zealand, ANZ releases **~NZD 1,667/month** into your everyday account over 12 months.',
         '**Source of funds & historical trail:** Even with FTS, Immigration New Zealand (INZ) strictly audits where the money came from before AIP—provide **6 months of "A"-class commercial bank statements**, Fixed Deposit (FD) receipts, or an approved education loan sanction letter alongside matching sponsor Ward Annual Income and Tax Clearance (*Kar Chuktani*).',
       ],
     },
@@ -1555,7 +1790,7 @@ export const DESTINATIONS: CountryGuide[] = [
         'Complete **eMedical & Chest X-Ray** at an INZ-approved panel clinic in Kathmandu and obtain a **Nepal Police Clearance Certificate (PCC)** (if staying 24+ months).',
         'Compile 6-month financial source documents and Statement of Purpose (SOP), then submit your **Fee Paying Student Visa** online via Immigration New Zealand (`immigration.govt.nz`) and pay **NZD 850** (complete VFS Global Kathmandu steps if requested).',
         'Receive **Approval in Principle (AIP)** from Immigration New Zealand (INZ).',
-        'Obtain Nepal **No Objection Certificate (NOC)** (`noc.moest.gov.np`), pay 1st-year tuition + insurance to the provider, open your **ANZ Bank New Zealand FTS** account, and remit **NZD 20,000** (~NRS 16.2 Lakh).',
+        'Obtain Nepal **No Objection Certificate (NOC)** (`noc.moest.gov.np`), pay 1st-year tuition + insurance to the provider, open your **ANZ Bank New Zealand FTS** account, and remit **NZD 20,000** (~NRS 17.2 Lakh).',
         'Upload tuition receipt, FTS confirmation (ANZ notifies INZ within ~24 hours), and NOC to receive your **eVisa**, then book travel.',
       ],
       costsHeading: 'Key costs:',
@@ -1563,7 +1798,7 @@ export const DESTINATIONS: CountryGuide[] = [
         'Fee Paying Student Visa charge: **New Zealand Dollars (NZD) 850** (~Nepalese Rupees / NRS 68,850, including NZD 485 application fee + NZD 265 Immigration Levy + NZD 100 International Visitor Conservation and Tourism Levy / IVL), plus any local VFS Global Kathmandu service fee.',
         'Nepal No Objection Certificate (NOC) fee: **Nepalese Rupees (NRS) 2,000**.',
         'eMedical, Chest X-Ray & Nepal Police Clearance (PCC): roughly **Nepalese Rupees (NRS) 15,000–25,000** combined.',
-        'Tuition & mandatory ANZ Funds Transfer Scheme (FTS): **NZD 22,000–38,000/year** (~NRS 17.8–30.8 Lakh/year) tuition + **NZD 20,000** (~NRS 16.2 Lakh) refundable/living FTS deposit + student insurance (~NZD 700–950/year, ~NRS 57K–77K).',
+        'Tuition & mandatory ANZ Funds Transfer Scheme (FTS): **NZD 22,000–38,000/year** (~NRS 18.9–32.7 Lakh/year) tuition + **NZD 20,000** (~NRS 17.2 Lakh) refundable/living FTS deposit + student insurance (~NZD 700–950/year, ~NRS 60K–82K).',
       ],
     },
     counselling: {
@@ -1577,7 +1812,7 @@ export const DESTINATIONS: CountryGuide[] = [
       partTimeReality:
         'Reality check: 25 hrs/week covers shared rent, groceries, and transport—it will NOT pay Year-2 tuition (NZD 25,000–38,000/yr). Because Year-1 tuition and NZD 20,000 FTS are paid upfront post-AIP, initial family liquidity must be strong.',
       postStudyWork:
-        '**Up to 3 years open Post-Study Work Visa (PSWV)** for full-time Bachelor’s (Level 7) & Master’s/PhD (Levels 9–10) studied 30+ weeks; Level 7 Graduate Diplomas and Level 5–7 diplomas follow Green List / qualifying degree rules (or 6-month Short-Term Graduate Work Visa) → transition to **Accredited Employer Work Visa (AEWV)** & **Green List / Skilled Migrant Residence**.',
+        '**Up to 3 years open Post-Study Work Visa (PSWV)** for full-time Bachelor’s (Level 7) & Master’s/PhD (Levels 9–10) studied 30+ weeks; **1-year open PSWV** for eligible Level 7 Graduate Diplomas (with prior recognized Bachelor’s); and a **6-month Short-Term Graduate Work Visa** for certain Level 5–7 graduates → transition to **Accredited Employer Work Visa (AEWV)** & **Green List / Skilled Migrant Residence**.',
       dependentPolicy:
         '**Level 9 Master’s & PhD: Spouse ALLOWED with open full-time Partner of a Student Work Visa** (dependent children eligible for domestic-rate schooling if partner holds work rights). **Standard Bachelor’s / Level 7–8: NO partner work rights** unless the qualification is explicitly listed on New Zealand’s **Green List** (e.g., specified nursing, teaching, engineering, construction).',
       gapPolicy:
@@ -1585,7 +1820,7 @@ export const DESTINATIONS: CountryGuide[] = [
       languageSummary:
         'International English Language Testing System (IELTS) Academic 6.0 (UG) / 6.5 (PG); Pearson Test of English (PTE) 50+ / 58+ widely accepted.',
       bankRuleSummary:
-        '6-month "A"-class bank savings/FD or education loan + mandatory post-AIP **ANZ Funds Transfer Scheme (FTS)** deposit of NZD 20,000 (~NRS 16.2L).',
+        '6-month "A"-class bank savings/FD or education loan + mandatory post-AIP **ANZ Funds Transfer Scheme (FTS)** deposit of NZD 20,000 (~NRS 17.2L).',
       sponsorIncomeRule:
         '**Accepted sponsors:** Parents, grandparents, or immediate close relatives with verifiable multi-year income; avoid distant friends/unverified sponsors. **Strict source-of-funds rule:** Even though living money goes into ANZ FTS after AIP, INZ verifies the **6-month origin** of both tuition and FTS funds—unexplained cash deposits right before applying trigger AIP refusal.',
       studentFit: {
@@ -1594,7 +1829,7 @@ export const DESTINATIONS: CountryGuide[] = [
         englishOrWaiver:
           'IELTS **6.0 / 6.5** or PTE **50+ / 58+**. **No Medium of Instruction (MOI) waiver** for visa; must hit NZQA test bands.',
         bankAccountAndSponsor:
-          '**6-mo "A"-class savings/FD** or **Education Loan** upfront, then **mandatory ANZ FTS (NZD 20,000 / ~NRS 16.2L)** + 1-yr tuition after AIP.',
+          '**6-mo "A"-class savings/FD** or **Education Loan** upfront, then **mandatory ANZ FTS (NZD 20,000 / ~NRS 17.2L)** + 1-yr tuition after AIP.',
         spouseRule:
           '**Master’s (Level 9) / PhD / Green List:** Spouse gets **open full-time work visa**. Standard **Bachelor’s:** NO partner work visa.',
         topRefusalTrap:
@@ -1617,7 +1852,7 @@ export const DESTINATIONS: CountryGuide[] = [
         {
           question:
             'How does the ANZ Funds Transfer Scheme (FTS) work, and how will your family pay Year 2–3 tuition?',
-          tip: 'Explain clearly: after AIP we remit Year-1 tuition + **NZD 20,000 (~NRS 16.2L)** to ANZ, released at **~NZD 1,667/month**, and parents’ ongoing annual income/loan covers Year 2+.',
+          tip: 'Explain clearly: after AIP we remit Year-1 tuition + **NZD 20,000 (~NRS 17.2L)** to ANZ, released at **~NZD 1,667/month**, and parents’ ongoing annual income/loan covers Year 2+.',
         },
         {
           question:
@@ -1634,7 +1869,7 @@ export const DESTINATIONS: CountryGuide[] = [
         {
           question: 'Do I have to pay 1st-year tuition and NZD 20,000 FTS before getting visa approval?',
           answer:
-            'No, you do not pay before applying. You submit your visa application first; once Immigration New Zealand (INZ) issues **Approval in Principle (AIP)**, you then obtain your Nepal No Objection Certificate (NOC), pay 1st-year tuition to the institution, and transfer **NZD 20,000 (~NRS 16.2 Lakh)** into your ANZ Bank New Zealand FTS account to receive your final eVisa.',
+            'No, you do not pay before applying. You submit your visa application first; once Immigration New Zealand (INZ) issues **Approval in Principle (AIP)**, you then obtain your Nepal No Objection Certificate (NOC), pay 1st-year tuition to the institution, and transfer **NZD 20,000 (~NRS 17.2 Lakh)** into your ANZ Bank New Zealand FTS account to receive your final eVisa.',
         },
         {
           question: 'What happens to the NZD 20,000 deposited in the ANZ Funds Transfer Scheme (FTS)?',
@@ -1682,7 +1917,7 @@ export const DESTINATIONS: CountryGuide[] = [
         category: 'Financial',
         stage: 'visa',
         label: '6-Month "A"-Class Bank Trail / Sanctioned Education Loan',
-        detail: 'Covers 1-yr tuition + NZD 20,000 (~NRS 16.2L) living + NZD 2,000 (~NRS 1.6L) travel',
+        detail: 'Covers 1-yr tuition + NZD 20,000 (~NRS 17.2L) living + NZD 2,000 (~NRS 1.72L) travel',
         expiryNote: 'Clean 6-mo source trail',
       },
       {
@@ -1723,23 +1958,23 @@ export const DESTINATIONS: CountryGuide[] = [
   },
   {
     id: 'south-korea',
-    index: '08',
+    index: '09',
     navName: 'South Korea',
     title: 'South Korea',
     visaPathway: 'D-2 Degree Visa / D-4 Language Visa',
     regionLabel: 'East Asia',
-    lastVerified: 'Nov 2026',
+    lastVerified: 'Dec 2026',
     snapshot: [
       {
         label: 'Bank Balance Benchmark',
-        value: 'USD 10K+ / 20K+ (~NRS 13.6L–27.2L+)',
-        note: 'US Dollars (USD) (~NRS 13.6L+ D-4 Language / ~NRS 27.2L+ D-2 Degree) + 6-mo statement',
+        value: 'USD 10K+ / 20K+ (~NRS 14.8L–29.6L+)',
+        note: 'US Dollars (USD) (~NRS 14.8L+ D-4 Language / ~NRS 29.6L+ D-2 Degree) + 6-mo statement',
         targetTab: '2',
       },
       {
         label: 'Visa + KVAC Fee',
         value: 'NRS 11,300',
-        note: 'Nepalese Rupees (NRS) 9,300 visa + NRS 2,000 Korea Visa Application Center (KVAC)',
+        note: 'Nepalese Rupees (NRS) 9,300 visa (KVAC rate 1 USD = 155 NPR) + NRS 2,000 service fee',
         targetTab: '5',
       },
       {
@@ -1762,9 +1997,9 @@ export const DESTINATIONS: CountryGuide[] = [
         '1 Semester Tuition + Dormitory Fee (before Certificate of Admission / COA): typically NRS 3.5–7.5 Lakh',
         'One-way flight + landing pocket money: ~NRS 1.6–2.4 Lakh',
       ],
-      bankBalanceShowNRS: 'NRS 13.6L+ (D-4) / NRS 27.2L+ (D-2)',
+      bankBalanceShowNRS: 'NRS 14.8L+ (D-4) / NRS 29.6L+ (D-2)',
       bankShowRule:
-        'US Dollars (USD) 10,000+ (~NRS 13.6L+) for D-4 Language or USD 20,000+ (~NRS 27.2L+) for D-2 Degree with a 6-month bank statement.',
+        'US Dollars (USD) 10,000+ (~NRS 14.8L+) for D-4 Language or USD 20,000+ (~NRS 29.6L+) for D-2 Degree with a 6-month bank statement.',
       totalTimeline: '3 – 5 months (start academic verification early)',
     },
     notarizationDocs: [
@@ -1784,7 +2019,7 @@ export const DESTINATIONS: CountryGuide[] = [
     section2: {
       title: '2. Financial Documents and Requirements',
       items: [
-        '**Bank balance benchmark:** Typically **US Dollars (USD) 10,000+** (~Nepalese Rupees / NRS 13.6+ Lakh) for D-4 language programs and **USD 20,000+** (~NRS 27.2+ Lakh) for D-2 degree programs, depending on university and embassy guidance.',
+        '**Bank balance benchmark:** Typically **US Dollars (USD) 10,000+** (~Nepalese Rupees / NRS 14.8+ Lakh) for D-4 language programs and **USD 20,000+** (~NRS 29.6+ Lakh) for D-2 degree programs, depending on university and embassy guidance.',
         '**Bank statement & hold rules:** Bank balance certificate and **6-month bank transaction statement** from an accepted bank showing clean funding sources, plus tuition payment proof / scholarship letter where applicable.',
       ],
     },
@@ -1840,7 +2075,7 @@ export const DESTINATIONS: CountryGuide[] = [
       languageSummary:
         'International English Language Testing System (IELTS) 5.5–6.5 or Test of Proficiency in Korean (TOPIK) Level 3+ for D-2 Degree; D-4 Language often accepts interview/basic Korean.',
       bankRuleSummary:
-        'US Dollars (USD) 10,000+ (~NRS 13.6L+) for D-4 Language / USD 20,000+ (~NRS 27.2L+) for D-2 Degree with 6-month clean bank transaction history.',
+        'US Dollars (USD) 10,000+ (~NRS 14.8L+) for D-4 Language / USD 20,000+ (~NRS 29.6L+) for D-2 Degree with 6-month clean bank transaction history.',
       sponsorIncomeRule:
         '**Accepted sponsors:** Parents (primary); both parents’ Ward Income & Tax Clearance (*Kar Chuktani*) translated into English + notarized with Nepali originals. **Check D-4 NOC rule:** Verify MoEST NOC policy before taking standalone D-4 language fees.',
       studentFit: {
@@ -1849,7 +2084,7 @@ export const DESTINATIONS: CountryGuide[] = [
         englishOrWaiver:
           'D-2 English track: IELTS **5.5–6.5**. D-2 Korean: TOPIK **3+**. D-4 Language: interview/basic Korean.',
         bankAccountAndSponsor:
-          '**USD 10K+ (~NRS 13.6L+) for D-4** / **USD 20K+ (~NRS 27.2L+) for D-2** + **6-mo bank statement** + notarized tax docs.',
+          '**USD 10K+ (~NRS 14.8L+) for D-4** / **USD 20K+ (~NRS 29.6L+) for D-2** + **6-mo bank statement** + notarized tax docs.',
         spouseRule:
           '**D-2 Degree (Master’s/PhD):** Yes (F-3 Visa). **D-4 Language:** NO dependents.',
         topRefusalTrap:
@@ -1871,7 +2106,7 @@ export const DESTINATIONS: CountryGuide[] = [
         {
           question:
             'How will you fund tuition and living costs during the first 6 months before part-time work is allowed (if on a D-4 Language Visa)?',
-          tip: 'State clearly that parents’ savings (USD 10,000+ / ~NRS 13.6L+) cover all 6 months of dorm & living costs with zero reliance on part-time work.',
+          tip: 'State clearly that parents’ savings (USD 10,000+ / ~NRS 14.8L+) cover all 6 months of dorm & living costs with zero reliance on part-time work.',
         },
         {
           question: 'What are your post-graduation career goals in Korea or Nepal?',
@@ -1916,7 +2151,7 @@ export const DESTINATIONS: CountryGuide[] = [
         id: 'kr-3',
         category: 'Financial',
         stage: 'visa',
-        label: 'US Dollars (USD) 10K–20K (~NRS 13.6L–27.2L) Bank Balance + 6-Month Statement',
+        label: 'US Dollars (USD) 10K–20K (~NRS 14.8L–29.6L) Bank Balance + 6-Month Statement',
         detail: 'Matched with notarized sponsor tax & income translations',
         requiresNotarization: true,
         expiryNote: '6-mo statement + fresh balance',
@@ -1952,23 +2187,23 @@ export const DESTINATIONS: CountryGuide[] = [
   },
   {
     id: 'uae',
-    index: '09',
+    index: '10',
     navName: 'United Arab Emirates (UAE / Dubai)',
     title: 'United Arab Emirates / Dubai',
     visaPathway: 'University-Sponsored Student Residence Visa',
     regionLabel: 'Middle East',
-    lastVerified: 'Nov 2026',
+    lastVerified: 'Dec 2026',
     snapshot: [
       {
         label: 'Bank Benchmark',
-        value: 'AED 15K–30K+ (~NRS 5.6–11.1L)',
-        note: 'UAE Dirham (AED) (~Nepalese Rupees / NRS 5.6–11.1 Lakh) if requested',
+        value: 'AED 15K–30K+ (~NRS 6.0–12.0L)',
+        note: 'UAE Dirham (AED) (~Nepalese Rupees / NRS 6.0–12.0 Lakh) if requested',
         targetTab: '2',
       },
       {
         label: 'Visa, Emirates ID & Medical',
-        value: 'AED 2,000–4,200 (~NRS 74K–1.55L)',
-        note: 'UAE Dirham (AED) for Emirates ID (EID) + Medical (~Nepalese Rupees / NRS 74,000–1.55 Lakh)',
+        value: 'AED 2,500–4,200 (~NRS 1.0–1.68L)',
+        note: 'UAE Dirham (AED) for Emirates ID (EID) + Medical (~NRS 1.0–1.68 Lakh; excl. refundable deposit)',
         targetTab: '5',
       },
       {
@@ -1985,15 +2220,15 @@ export const DESTINATIONS: CountryGuide[] = [
       },
     ],
     quickAnswer: {
-      cashBeforeFlyingNRS: 'NRS 5.5 – 12 Lakh',
+      cashBeforeFlyingNRS: 'NRS 6 – 13 Lakh',
       cashBreakdown: [
         'Ministry of Foreign Affairs (MOFA) & United Arab Emirates (UAE) Embassy attestation, No Objection Certificate (NOC) & English test (if required): ~Nepalese Rupees (NRS) 40,000–65,000',
-        'Initial Tuition Installment + Refundable Visa Deposit: typically UAE Dirham (AED) 8,000–22,000 (~NRS 3.0–8.1 Lakh)',
-        'UAE Visa, Emirates ID (EID), Medical & Insurance (AED 2,000–4,200 / ~NRS 74K–1.55L) + Flight (~NRS 65K–95K)',
+        'Initial Tuition Installment + Refundable Visa Deposit: typically UAE Dirham (AED) 8,000–22,000 (~NRS 3.2–8.8 Lakh)',
+        'UAE Visa, Emirates ID (EID), Medical & Insurance (AED 2,500–4,200 / ~NRS 1.0–1.68L) + Flight (~NRS 65K–95K)',
       ],
-      bankBalanceShowNRS: 'NRS 0 – 11 Lakh (Low Bank Hurdle)',
+      bankBalanceShowNRS: 'NRS 0 – 12 Lakh (Low Bank Hurdle)',
       bankShowRule:
-        'Usually no large locked bank balance required—only tuition/visa deposit, plus a recent AED 15K–30K (~NRS 5.6–11.1L) statement if requested.',
+        'Usually no large locked bank balance required—only tuition/visa deposit, plus a recent AED 15K–30K (~NRS 6.0–12.0L) statement if requested.',
       totalTimeline: '1.5 – 3 months from Offer Letter to flying',
     },
     notarizationDocs: [
@@ -2011,7 +2246,7 @@ export const DESTINATIONS: CountryGuide[] = [
     section2: {
       title: '2. Financial Documents and Requirements',
       items: [
-        '**Bank balance & deposits:** Lower upfront bank-balance hurdles than Western countries—typically **United Arab Emirates Dirham (AED) 15,000 – 30,000+** (~Nepalese Rupees / NRS 5.6–11.1 Lakh) in recent bank statements if requested by the institution or immigration, alongside first tuition installment payment and a refundable visa security deposit.',
+        '**Bank balance & deposits:** Lower upfront bank-balance hurdles than Western countries—typically **United Arab Emirates Dirham (AED) 15,000 – 30,000+** (~Nepalese Rupees / NRS 6.0–12.0 Lakh) in recent bank statements if requested by the institution or immigration, alongside first tuition installment payment and a refundable visa security deposit.',
       ],
     },
     section3: {
@@ -2064,16 +2299,16 @@ export const DESTINATIONS: CountryGuide[] = [
       languageSummary:
         'International English Language Testing System (IELTS) 5.5–6.5 or university internal English placement / Medium of Instruction (MOI) waiver.',
       bankRuleSummary:
-        'Low bank barrier (UAE Dirham / AED 15K–30K+, ~NRS 5.6–11.1 Lakh if requested); focuses on tuition installment.',
+        'Low bank barrier (UAE Dirham / AED 15K–30K+, ~NRS 6.0–12.0 Lakh if requested); focuses on tuition installment.',
       sponsorIncomeRule:
-        '**Minimal bank hurdle:** Universities sponsor the Entry Permit based on **initial tuition deposit + refundable visa deposit**, not a locked 40-Lakh bank balance. Keep a recent AED 15K–30K (~NRS 5.6–11.1L) parent statement ready if requested.',
+        '**Minimal bank hurdle:** Universities sponsor the Entry Permit based on **initial tuition deposit + refundable visa deposit**, not a locked 40-Lakh bank balance. Keep a recent AED 15K–30K (~NRS 6.0–12.0L) parent statement ready if requested.',
       studentFit: {
         academicsAndGap:
           '+2 **50%–60%+**; Bachelor’s **55%–60%+**. **Very gap-friendly** (long gaps accepted smoothly).',
         englishOrWaiver:
           'IELTS **5.5–6.5** OR **MOI waiver / internal university placement test** at many Dubai campuses.',
         bankAccountAndSponsor:
-          '**NO large locked bank show**—just tuition/visa deposit + recent AED 15K–30K (~NRS 5.6–11.1L) statement if asked.',
+          '**NO large locked bank show**—just tuition/visa deposit + recent AED 15K–30K (~NRS 6.0–12.0L) statement if asked.',
         spouseRule:
           '**Single-student Entry Permit** initially (family sponsorship later via work salary/Golden Visa).',
         topRefusalTrap:
@@ -2095,7 +2330,7 @@ export const DESTINATIONS: CountryGuide[] = [
         {
           question:
             'Have you budgeted Dubai accommodation and Emirates ID (EID) / medical fees beyond the tuition deposit?',
-          tip: 'Factor AED 1,500–2,800/month (~NRS 55K–1.04L/month) shared housing + food plus AED 2,000–4,200 EID/medical/insurance.',
+          tip: 'Factor AED 1,500–2,800/month (~NRS 60K–1.12L/month) shared housing + food plus AED 2,500–4,200 EID/medical/insurance.',
         },
         {
           question:
@@ -2149,7 +2384,7 @@ export const DESTINATIONS: CountryGuide[] = [
         category: 'Financial',
         stage: 'visa',
         label: 'Tuition Deposit + Refundable Visa Security Deposit',
-        detail: 'Keep UAE Dirham (AED) 15K–30K (~NRS 5.6–11.1L) recent statement ready',
+        detail: 'Keep UAE Dirham (AED) 15K–30K (~NRS 6.0–12.0L) recent statement ready',
       },
       {
         id: 'ae-5',
@@ -2166,23 +2401,23 @@ export const DESTINATIONS: CountryGuide[] = [
   },
   {
     id: 'uk',
-    index: '10',
+    index: '11',
     navName: 'United Kingdom (UK)',
     title: 'United Kingdom',
     visaPathway: 'UK Student Visa',
     regionLabel: 'Europe',
-    lastVerified: 'Nov 2026',
+    lastVerified: 'Dec 2026',
     snapshot: [
       {
         label: 'Maintenance (9 Mos)',
-        value: '£1,529 / £1,171 (~NRS 2.66L / 2.04L)',
-        note: 'British Pounds (GBP): 9 mos London £13,761 (~NRS 23.9L) / Outside £10,539 (~NRS 18.3L); rises 30 Nov 2026',
+        value: '£1,570 / £1,203 (~NRS 2.97L / 2.27L)',
+        note: 'British Pounds (GBP): 9 mos London £14,130 (~NRS 26.7L) / Outside £10,827 (~NRS 20.5L); eff. 30 Nov 2026',
         targetTab: '2',
       },
       {
         label: 'Visa Fee + IHS',
-        value: '£558 (~NRS 97K) + £1,035/yr',
-        note: 'Visa ~NRS 97,100 + Immigration Health Surcharge (IHS) ~NRS 1.80L/yr (£776 / ~NRS 1.35L if <18)',
+        value: '£558 (~NRS 1.05L) + £776/yr',
+        note: 'Visa ~NRS 1,05,500 + Student Immigration Health Surcharge (IHS) £776/yr (~NRS 1.47L/yr)',
         targetTab: '5',
       },
       {
@@ -2199,16 +2434,16 @@ export const DESTINATIONS: CountryGuide[] = [
       },
     ],
     quickAnswer: {
-      cashBeforeFlyingNRS: 'NRS 12 – 22 Lakh (Actual Spend)',
+      cashBeforeFlyingNRS: 'NRS 13 – 24 Lakh (Actual Spend)',
       cashBreakdown: [
         'English Test (International English Language Testing System / IELTS for UK Visas and Immigration / UKVI or Pearson Test of English / PTE) + Nepal docs, No Objection Certificate (NOC) & International Organization for Migration (IOM) Tuberculosis (TB) test: ~Nepalese Rupees (NRS) 55,000–70,000',
-        'Tuition Deposit (to get Confirmation of Acceptance for Studies / CAS): typically British Pounds (£) 3,000–8,000 (~NRS 5.2–13.9 Lakh)',
-        'United Kingdom (UK) Student Visa (£558 / ~NRS 97,100) + Upfront Immigration Health Surcharge (IHS at £1,035/yr: ~NRS 2.70L for 1-yr Master’s or ~NRS 6.30L for 3-yr Bachelor’s)',
+        'Tuition Deposit (to get Confirmation of Acceptance for Studies / CAS): typically British Pounds (£) 3,000–8,000 (~NRS 5.7–15.1 Lakh)',
+        'United Kingdom (UK) Student Visa (£558 / ~NRS 1,05,500) + Upfront Student IHS at £776/yr (£1,164 / ~NRS 2.20L for 1-yr Master’s; £2,716 / ~NRS 5.13L for 3-yr Bachelor’s)',
         'One-way flight + landing pocket money: ~NRS 1.8–2.6 Lakh',
       ],
-      bankBalanceShowNRS: 'NRS 32 – 45+ Lakh (28-Day Hold — NOT Spent)',
+      bankBalanceShowNRS: 'NRS 35 – 50+ Lakh (28-Day Hold — NOT Spent)',
       bankShowRule:
-        'Must hold 9 months living (£10,539 / ~NRS 18.3L outside London or £13,761 / ~NRS 23.9L in London) PLUS unpaid 1st-year CAS tuition continuously for 28 consecutive days in your or parents’ bank (or education loan).',
+        'Must hold 9 months living (£10,827 / ~NRS 20.5L outside London or £14,130 / ~NRS 26.7L in London) PLUS unpaid 1st-year CAS tuition continuously for 28 consecutive days in your or parents’ bank (or education loan).',
       totalTimeline: '3 – 5 months from Offer Letter to flying',
     },
     notarizationDocs: [
@@ -2227,7 +2462,7 @@ export const DESTINATIONS: CountryGuide[] = [
     section2: {
       title: '2. Financial Documents and Requirements',
       items: [
-        '**Maintenance (living cost) funds:** Must show **British Pounds (GBP / £) 1,529/month** (~Nepalese Rupees / NRS 2.66 Lakh/month) for courses in London (up to 9 months = **£13,761**, ~NRS 23.9 Lakh) or **£1,171/month** (~NRS 2.04 Lakh/month) for courses outside London (up to 9 months = **£10,539**, ~NRS 18.3 Lakh), **increasing on 30 November 2026** to **£1,570/month** (~NRS 2.73 Lakh/month, London) and **£1,203/month** (~NRS 2.09 Lakh/month, outside London), **plus** any remaining unpaid first-year tuition fees shown on your Confirmation of Acceptance for Studies (CAS).',
+        '**Maintenance (living cost) funds (effective 30 November 2026):** Must show **British Pounds (GBP / £) 1,570/month** (~Nepalese Rupees / NRS 2.97 Lakh/month) for courses in London (up to 9 months = **£14,130**, ~NRS 26.7 Lakh) or **£1,203/month** (~NRS 2.27 Lakh/month) for courses outside London (up to 9 months = **£10,827**, ~NRS 20.5 Lakh), **plus** any remaining unpaid first-year tuition fees shown on your Confirmation of Acceptance for Studies (CAS).',
         '**28-day rule:** The full required amount must be held continuously for at least **28 consecutive days**, ending no more than **31 days** before the online visa application date, in an approved bank account (your own or a parent’s).',
       ],
     },
@@ -2258,11 +2493,11 @@ export const DESTINATIONS: CountryGuide[] = [
       ],
       costsHeading: 'Key costs:',
       costs: [
-        'United Kingdom (UK) Student Visa fee: **British Pounds (GBP / £) 558** (~Nepalese Rupees / NRS 97,100).',
-        '**Immigration Health Surcharge (IHS):** **British Pounds (£) 1,035/year** (~NRS 1.80 Lakh/year) for standard adult applicants (**£776/year**, ~NRS 1.35 Lakh/year for applicants under 18 at application), paid upfront for the full visa duration.',
+        'United Kingdom (UK) Student Visa fee: **British Pounds (GBP / £) 558** (~Nepalese Rupees / NRS 1,05,500).',
+        '**Immigration Health Surcharge (IHS):** **British Pounds (£) 776/year** (~NRS 1.47 Lakh/year) — the discounted GOV.UK Student & Dependant rate (charged in 6-month blocks of £388; £1,164 / ~NRS 2.20L for a typical 12-mo Master’s, £2,716 / ~NRS 5.13L for a 3-yr Bachelor’s).',
         'Nepal No Objection Certificate (NOC) fee: **Nepalese Rupees (NRS) 2,000**.',
         'International Organization for Migration (IOM) Tuberculosis (TB) test & Visa Facilitation Services (VFS Global) charges: roughly **Nepalese Rupees (NRS) 10,000–20,000+** combined.',
-        'Tuition: varies by university and course (typically British Pounds / £12,000–25,000+/year, ~NRS 20.9–43.5+ Lakh/year).',
+        'Tuition: varies by university and course (typically British Pounds / £12,000–25,000+/year, ~NRS 22.7–47.3+ Lakh/year).',
       ],
     },
     counselling: {
@@ -2277,7 +2512,7 @@ export const DESTINATIONS: CountryGuide[] = [
       partTimeReality:
         'Reality check: 20 hrs/week covers food and shared rent (especially outside London)—students should NOT rely on part-time wages to pay Master’s/Bachelor’s tuition installments.',
       postStudyWork:
-        '**2 years Graduate Route** for Bachelor’s/Master’s (**3 years for PhD**) — verify latest GOV.UK guidance in case standard Graduate Route adjusts to 18 months for future cohorts.',
+        '**18 months Graduate Route** for Bachelor’s/Master’s applications submitted **on or after 1 January 2027** (2 years if applied on or before 31 Dec 2026); **3 years for PhD** graduates (unchanged).',
       dependentPolicy:
         '**NO for Undergraduate & Taught Master’s.** Dependents are allowed **ONLY for Research Master’s (MRes) / Doctor of Philosophy (PhD)** or government-sponsored scholars.',
       gapPolicy:
@@ -2322,7 +2557,7 @@ export const DESTINATIONS: CountryGuide[] = [
         {
           question:
             'What is the exact maintenance requirement outside vs inside London and how long must it stay in your bank?',
-          tip: 'Quote **£1,171/mo (£10,539 / ~NRS 18.3L)** outside London vs **£1,529/mo (£13,761 / ~NRS 23.9L)** in London (rising Nov 2026) held **28 consecutive days**.',
+          tip: 'Quote **£1,203/mo (£10,827 / ~NRS 20.5L)** outside London vs **£1,570/mo (£14,130 / ~NRS 26.7L)** in London (eff. 30 Nov 2026) held **28 consecutive days**.',
         },
       ],
       faqs: [
@@ -2330,7 +2565,7 @@ export const DESTINATIONS: CountryGuide[] = [
           question:
             'How much money and time does it take to go to the United Kingdom (UK)? ("UK jana kati lagcha?")',
           answer:
-            'There are two separate numbers to explain clearly: (1) Actual Cash Spent Before Flying is roughly Nepalese Rupees (NRS) 12–22 Lakh (English test & Nepal Tuberculosis / TB test ~NRS 60K + university tuition deposit £3,000–£8,000 / ~NRS 5.2–13.9L + visa fee £558 / ~NRS 97K + upfront Immigration Health Surcharge / IHS ~NRS 2.7L for Master’s or ~NRS 6.3L for Bachelor’s + flight ~NRS 2L). (2) Bank Balance Show Amount (not spent, just held for 28 consecutive days) is roughly NRS 32–45+ Lakh to cover 9 months living (£10,539–£13,761) plus the remaining unpaid 1st-year tuition. Total timeline from Offer Letter to flying is 3–5 months.',
+            'There are two separate numbers to explain clearly: (1) Actual Cash Spent Before Flying is roughly Nepalese Rupees (NRS) 13–24 Lakh (English test & Nepal Tuberculosis / TB test ~NRS 60K + university tuition deposit £3,000–£8,000 / ~NRS 5.7–15.1L + visa fee £558 / ~NRS 1.05L + upfront Student IHS at £776/yr: ~NRS 2.20L for 1-yr Master’s or ~NRS 5.13L for 3-yr Bachelor’s + flight ~NRS 2L). (2) Bank Balance Show Amount (not spent, just held for 28 consecutive days) is roughly NRS 35–50+ Lakh to cover 9 months living (£10,827–£14,130) plus the remaining unpaid 1st-year tuition. Total timeline from Offer Letter to flying is 3–5 months.',
         },
         {
           question: 'Can I use my uncle’s, aunt’s, or sibling’s bank account for the United Kingdom (UK) 28-day rule?',
@@ -2350,7 +2585,7 @@ export const DESTINATIONS: CountryGuide[] = [
         {
           question: 'How much is the Immigration Health Surcharge (IHS) for a 1-year Master’s?',
           answer:
-            'United Kingdom (UK) visas for a 12-month Master’s normally grant ~16–18 months total stay (including wrap-up months), so Immigration Health Surcharge (IHS) is charged in 6-month blocks—typically 1.5 years (British Pounds / £1,552.50, ~Nepalese Rupees / NRS 2.70 Lakh) paid upfront online.',
+            'Student visa applicants qualify for the discounted **£776/year** GOV.UK rate (charged in 6-month blocks of £388). A 12-month Master’s normally grants ~16–17 months total visa stay (including wrap-up months), so IHS totals **£1,164** (~Nepalese Rupees / NRS 2.20 Lakh) paid upfront online.',
         },
       ],
     },
@@ -2368,7 +2603,7 @@ export const DESTINATIONS: CountryGuide[] = [
         category: 'Financial',
         stage: 'visa',
         label: '28-Day Continuous Bank Balance (Own or Parent)',
-        detail: 'British Pounds (£) 13,761 (~NRS 23.9L) London / £10,539 (~NRS 18.3L) Outside + unpaid CAS tuition',
+        detail: 'British Pounds (£) 14,130 (~NRS 26.7L) London / £10,827 (~NRS 20.5L) Outside + unpaid CAS tuition',
         expiryNote: 'Hold 28d · ≤31d before apply',
       },
       {
@@ -2399,33 +2634,33 @@ export const DESTINATIONS: CountryGuide[] = [
         category: 'Government',
         stage: 'visa',
         label: 'Ministry of Education (MoEST) No Objection Certificate (NOC), GOV.UK Immigration Health Surcharge (IHS) + Visa & Visa Facilitation Services (VFS Global)',
-        detail: 'Visa British Pounds (£) 558 (~NRS 97.1K) + IHS £1,035/yr (~NRS 1.80L/yr) upfront',
+        detail: 'Visa British Pounds (£) 558 (~NRS 1.05L) + Student IHS £776/yr (~NRS 1.47L/yr) upfront',
       },
     ],
     calculator: {
       currency: 'GBP',
-      livingFloorSingle: 10539,
+      livingFloorSingle: 10827,
     },
   },
   {
     id: 'usa',
-    index: '11',
+    index: '12',
     navName: 'United States of America (USA)',
     title: 'United States of America',
     visaPathway: 'F-1 Student Visa',
     regionLabel: 'North America',
-    lastVerified: 'Nov 2026',
+    lastVerified: 'Dec 2026',
     snapshot: [
       {
         label: '1-Year Liquid Proof',
-        value: 'Form I-20 (~NRS 47.6–74.8L+)',
-        note: 'US Dollars (USD) 35,000–55,000+ (~Nepalese Rupees / NRS 47.6–74.8 Lakh+) pre-aid',
+        value: 'Form I-20 (~NRS 51.8–81.4L+)',
+        note: 'US Dollars (USD) 35,000–55,000+ (~Nepalese Rupees / NRS 51.8–81.4 Lakh+) pre-aid',
         targetTab: '2',
       },
       {
         label: 'SEVIS + MRV Fees',
-        value: 'USD 350 + 185 (~NRS 72.8K)',
-        note: 'Student and Exchange Visitor Information System (SEVIS I-901 ~NRS 47,600) + Machine Readable Visa (MRV ~NRS 25,200)',
+        value: 'USD 350 + 185 (~NRS 79.2K)',
+        note: 'Student and Exchange Visitor Information System (SEVIS I-901 ~NRS 51,800) + Machine Readable Visa (MRV ~NRS 27,400)',
         targetTab: '5',
       },
       {
@@ -2442,14 +2677,14 @@ export const DESTINATIONS: CountryGuide[] = [
       },
     ],
     quickAnswer: {
-      cashBeforeFlyingNRS: 'NRS 2.5 – 4.5 Lakh Pre-Visa (Tuition Paid After Visa)',
+      cashBeforeFlyingNRS: 'NRS 2.5 – 4.8 Lakh Pre-Visa (Tuition Paid After Visa)',
       cashBreakdown: [
         'English & Admissions Tests (International English Language Testing System / IELTS, Test of English as a Foreign Language / TOEFL, Duolingo English Test / DET + Scholastic Assessment Test / SAT or Graduate Record Examinations / GRE) + university application fees: ~Nepalese Rupees (NRS) 60,000–1,20,000',
-        'Student and Exchange Visitor Information System (SEVIS I-901: US Dollars / USD 350 / ~NRS 47,600) + Machine Readable Visa (MRV: USD 185 / ~NRS 25,200) + Ministry of Education (MoEST) No Objection Certificate (NOC: NRS 2,000)',
+        'Student and Exchange Visitor Information System (SEVIS I-901: US Dollars / USD 350 / ~NRS 51,800) + Machine Readable Visa (MRV: USD 185 / ~NRS 27,400) + Ministry of Education (MoEST) No Objection Certificate (NOC: NRS 2,000)',
         'Upfront tuition before visa interview: NRS 0 (tuition is paid only AFTER F-1 Student Visa approval)',
-        'After Visa Approval: Flight (~NRS 1.8–2.5 Lakh) + 1st-semester tuition/housing as billed (~NRS 8–20+ Lakh depending on scholarships)',
+        'After Visa Approval: Flight (~NRS 1.8–2.5 Lakh) + 1st-semester tuition/housing as billed (~NRS 9–22+ Lakh depending on scholarships)',
       ],
-      bankBalanceShowNRS: 'NRS 47.6 – 74.8+ Lakh (Net Form I-20 Deficit)',
+      bankBalanceShowNRS: 'NRS 51.8 – 81.4+ Lakh (Net Form I-20 Deficit)',
       bankShowRule:
         'Show liquid bank balance, scholarship letters, or sanctioned education loan covering 1-year net Form I-20 cost—you do NOT spend this before the visa interview.',
       totalTimeline: '6 – 9 months (apply early for Fall scholarships & Kathmandu interview slots)',
@@ -2500,11 +2735,11 @@ export const DESTINATIONS: CountryGuide[] = [
       ],
       costsHeading: 'Key costs:',
       costs: [
-        '**Student and Exchange Visitor Information System (SEVIS) Form I-901 fee:** **US Dollars (USD) 350** (~Nepalese Rupees / NRS 47,600).',
-        '**Machine Readable Visa (MRV) application fee:** **US Dollars (USD) 185** (~Nepalese Rupees / NRS 25,200).',
-        '**Visa Integrity Fee (if applicable):** Statutory minimum **US Dollars (USD) 250** (~Nepalese Rupees / NRS 34,000) under United States (US) law—verify whether collection is active at issuance before paying.',
+        '**Student and Exchange Visitor Information System (SEVIS) Form I-901 fee:** **US Dollars (USD) 350** (~Nepalese Rupees / NRS 51,800).',
+        '**Machine Readable Visa (MRV) application fee:** **US Dollars (USD) 185** (~Nepalese Rupees / NRS 27,400). Core government total: **USD 535** (~NRS 79,200).',
+        '**Note on Visa Integrity Fee:** Applies only to selected nonimmigrant categories when enacted—standard **F-1 student visa** applicants currently pay only SEVIS I-901 + MRV unless otherwise notified by travel.state.gov.',
         'Nepal No Objection Certificate (NOC) fee: **Nepalese Rupees (NRS) 2,000**.',
-        'Tuition: varies widely by university and scholarships/aid (typically USD 15,000–45,000+/year, ~NRS 20.4–61.2+ Lakh/year before scholarships).',
+        'Tuition: varies widely by university and scholarships/aid (typically USD 15,000–45,000+/year, ~NRS 22.2–66.6+ Lakh/year before scholarships).',
       ],
     },
     counselling: {
@@ -2632,7 +2867,7 @@ export const DESTINATIONS: CountryGuide[] = [
         category: 'Prepared',
         stage: 'visa',
         label: 'Form DS-160 Confirmation, Student and Exchange Visitor Information System (SEVIS I-901) & Machine Readable Visa (MRV) Receipt',
-        detail: 'SEVIS USD 350 (~NRS 47,600) + MRV USD 185 (~NRS 25,200); include 5-year social media handles',
+        detail: 'SEVIS USD 350 (~NRS 51,800) + MRV USD 185 (~NRS 27,400); include 5-year social media handles',
       },
       {
         id: 'us-6',

@@ -136,16 +136,16 @@ const CHECKLIST_CATEGORY_COLORS: Record<
 };
 
 const RATE_ANCHORS: Record<CurrencyCode, string> = {
-  AUD: '1 Australian Dollar (AUD) ≈ NRS 91',
-  CAD: '1 Canadian Dollar (CAD) ≈ NRS 99',
-  DKK: '1 Danish Krone (DKK) ≈ NRS 19.6',
-  EUR: '1 Euro (EUR) ≈ NRS 148',
+  AUD: '1 Australian Dollar (AUD) ≈ NRS 96',
+  CAD: '1 Canadian Dollar (CAD) ≈ NRS 103',
+  DKK: '1 Danish Krone (DKK) ≈ NRS 21',
+  EUR: '1 Euro (EUR) ≈ NRS 158',
   INR: '1 Indian Rupee (INR) = NRS 1.60 (fixed peg)',
-  JPY: '10 Japanese Yen (JPY) ≈ NRS 9.1',
-  NZD: '1 New Zealand Dollar (NZD) ≈ NRS 81',
-  USD: '1 US Dollar (USD) ≈ NRS 136',
-  AED: '1 UAE Dirham (AED) ≈ NRS 37',
-  GBP: '1 British Pound (£ / GBP) ≈ NRS 174',
+  JPY: '10 Japanese Yen (JPY) ≈ NRS 9.2',
+  NZD: '1 New Zealand Dollar (NZD) ≈ NRS 86',
+  USD: '1 US Dollar (USD) ≈ NRS 148',
+  AED: '1 UAE Dirham (AED) ≈ NRS 40',
+  GBP: '1 British Pound (£ / GBP) ≈ NRS 189',
 };
 
 interface CountryGuideViewProps {
@@ -741,7 +741,7 @@ export const CountryGuideView: React.FC<CountryGuideViewProps> = ({
           </div>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-11 gap-1.5">
+        <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-12 gap-1.5">
           {DESTINATIONS.map((item) => {
             const isSelected = item.id === country.id;
             return (
